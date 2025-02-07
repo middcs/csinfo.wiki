@@ -1,0 +1,51 @@
+==Community Resources==
+{|
+|
+===Student Orgs===
+* [http://go.middlebury.edu/middleendian/ MiddleEndian], the Middlebury College Computer Science Club
+* [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women in Computer Science Club
+* [https://urstem.wixsite.com/urstem/about UR-STEM], Underrepresented in STEM
+|
+===Tutor & Grader Info===
+*[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/ Tutor Resource Hub]
+*[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/faqs.html CS Tutoring & Grading FAQ's]
+*[[Zoom Tutoring | Tutor Zoom Assistance]]
+
+|
+===Technical Guides===
+* [https://www.cs.middlebury.edu/~pjohnson/guides/linux/ Installing Linux in VirtualBox]
+* [[Basin |Using Basin]]
+* [[CS312 Software | Installing CS312 Software]]
+|
+
+
+* [https://mediawiki.middlebury.edu/LIS/VPN_Setup_Instructions VPN Setup]
+* [https://mediawiki.middlebury.edu/LIS/GO#Create_your_own_GO_shortcuts Making Your Own Go Link]
+* [[Useful Tools]]
+|}
+== Major Resources ==
+{|
+|
+===Course Advising===
+* [[MajorAdvising|Advice on picking an advisor and duties relative to advising]]
+* [[WhichIntroCourse|Which introductory course should you take?  CS 145?  CS 150?  CS 190?]]
+* [[NavigatingTheMajor|Navigating the Computer Science Major at Middlebury]]
+* [[IndependentStudy|Independent study in computer science]]
+|
+===Additional Opportunities===
+* [[StudyAbroad|Studying abroad as a Computer Science Major (and getting credit for CS courses taken at another institution)]]
+* [[SummerResearch|Summer research in computer science]]
+* [[CS Conferences for Undergraduates]]
+* [https://repository.middlebury.edu/islandora/search/dc.subject%3A%28Computer%5C%20Science%29?cp=islandora%3Ascholarship Past computer science theses]
+|
+===Starting Your Career===
+* [[GradSchoolInCS|Almost everything you ever wanted to know about grad school in computer science]]
+* [https://www.middlebury.edu/office/careers-internships/i-want-to/graduate-professional-schools Apply to Grad School (CCI)]
+* [https://www.middlebury.edu/office/careers-internships/i-want-to/find-fund-internships Finding an Internship (CCI)]
+* [https://www.middlebury.edu/office/careers-internships/i-want-to/jobs Finding a Job (CCI)]
+|}
+
+== Miscellaneous ==
+* [[Departmental Office Hours]] - Join us for psuedo-weekly chats!
+* [[Climate feedback|Climate Feedback Form]] -  Anonymously give feedback to our department.
+* Information on using MediaWiki (eg, editing, configuration) can be found [[MediaWikiInfo|here]].
