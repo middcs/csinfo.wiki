@@ -1,0 +1,33 @@
+A great way to stay connected in the major is to join the CS Departmental Office Hours.
+
+These are casual hours held weekly for Faculty & Majors to just come and chat with eachother.
+
+There is usually a designated topic for each session, which is a good starting point for conversation, but it is by no means the only topic of discussion.
+
+These are currently being conducted remotely, so please keep an eye on your inbox for upcoming meetings! 
+
+The Zoom Link for Departmental Office Hours is [https://middlebury.zoom.us/j/99472946047?pwd=UWtCc1B3VUN6c2xwekE2RDI5dUROQT09 right here].
+
+See previous discussion topics below: 
+
+{| class="wikitable"
+|Oct 12-16-20
+|How does your department attract diverse students who are undecided about their majors
+|-
+|Oct 19-23-20
+|Computing and the Environment
+|-
+|Oct 26-30-20
+|CS Origin stories
+|-
+|Nov 2-6-20
+|Group work in CS
+|-
+|Nov 9-13-20
+|How to pick electives and design your major
+|-
+|Nov 16-20-20
+|Ethics in CS
+|-
+|}
+
