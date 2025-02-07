@@ -1,0 +1,227 @@
+This page is a repository of information about graduate studies in Computer Science.  It is intended to be a resource for students applying to graduate school as well as for those who are considering it.
+
+
+== Types ==
+
+Graduate degrees awarded in CS are (usually) limited to Master of Science (MS) and Doctor of Philosophy (PhD).  Some schools have separate admissions for the two degrees.  Some schools (eg, MIT, UW) don't have a distinct MS program, in which case the MS is often earned along the way.  (For a variety of reasons, some students bail with the MS.)
+
+=== MS (coursework) ===
+
+No research.  Take ~2 years of more advanced classes.  Often does not include financial support.  As a revenue stream, some schools (eg, NYU) accept anybody with a pulse into their MS program and offer no financial support.  This option is widely held to be the most financially advantageous. Sometimes a company will pay for the employees to obtain a course-only MS.
+
+=== MS (thesis) ===
+
+Yes research.  Take ~1 year of more advanced classes and then spend ~1 year "doing research".  Sometimes includes financial support (usually depends on the faculty member with whom you're working: if they have a grant under which your work falls, you can often get tuition covered by a research assistantship---see below).
+
+=== PhD ===
+
+Tons of research.  Amount of coursework varies, between 1 and 2 years.  After that, it's all research, all the time.  Duration is usually 5-7 years total.
+
+== What is research? ==
+
+The creation of knowledge.
+
+==== Reading papers ====
+
+But first, you have to know the current state of knowledge, which means reading bazillions of research papers, taking notes, thinking, talking, synthesizing.
+
+==== Inventing knowledge ====
+
+Once you've gotten the lay of the land, you're going to have ideas.  Put them into motion, build something new and different, measure it, report your results.
+
+==== Experimental vs Theoretical ====
+
+Original research (as opposed to, eg, surveys of existing research) in CS usually falls into two camps: experimental and theoretical.  An experimental research paper often reads like this: "there exist systems/applications that solve problem X; I built something that solves the same problem; I measured my solution against pre-existing solutions and it's better by a factor of Y".  A theoretical research paper often reads like a really long, elaborate proof of the sort you write in, eg, CSCI 301, albeit with more context.
+
+== Careers ==
+
+What can you do with a graduate degree?  With an MS, your opportunities are more or less the same as with a Bachelor's degree.  A PhD opens up some different doors, however.
+
+=== Industry (product) ===
+
+You could be employed in a product focused setting, often working on something that requires specific background knowledge (e.g. machine learning, bioinformatics).
+
+=== Industrial research ===
+
+Companies like Google, Microsoft, Apple, Amazon, and IBM employ people with PhDs to solve really hard (and, some might argue, really fun) problems.  Extremely few companies these days, however, pursue "blue sky" research: that is, research without a marketable end goal in mind.
+
+=== Government research ===
+
+The big national labs like Lawrence Livermore, Sandia, Oak Ridge, PNNL, etc.
+
+=== Academia ===
+
+Institutes of higher education generally fall into two categories: teaching-focused and research-focused, with surprisingly little gradations in between.  The main differences are: how much time you spend with undergrads, how much time you spend writing grants, how much time you spend doing research.
+
+==== Research focused ====
+
+"R1 institutions", indicating status conferred on them by the government as research-intensive schools.  Generally speaking, lots of research, lots of grant writing, much less interaction with undergrads (because they don't do the kind of research you're being paid to produce).  Examples: MIT, CMU, all the Ivies, almost all big state schools.
+
+==== Teaching focused ====
+
+Liberal arts colleges, teaching colleges, undergrad-only schools.  Generally less research (especially because no grad students), much less grant writing (if any), and much more interaction with undergrads.  Examples: all the NESCAC schools, community colleges.
+
+== Experience ==
+
+(This is specific to PhD.)
+
+=== Coursework ===
+
+As mentioned above, 1 to 2 years of coursework, usually advanced versions of courses you took as an undergrad: eg, Advanced Algorithms, Advanced Theory, Advanced Operating Systems.  There will likely also be more narrowly-focused courses.  Schools will often allow you to re-take undergrad courses as a grad student, just to brush up on the material.
+
+=== Research ===
+
+The bulk of your time will be spent doing research: reading papers, talking to people about ideas, making ideas happen.
+
+=== Quals ===
+
+Either after your coursework is complete or you've got a bit of a foothold on the research side of things, you'll take some sort of qualification exam.  This can take many forms.  It could be:
+
+* a brutally long written exam covering all aspects of computer science;
+* an oral presentation about existing research after which you are grilled by a faculty committee;
+* a research project for which you give an oral report and are afterwards grilled by a faculty committee;
+* or something completely different.
+
+=== Finding an advisor ===
+
+After your quals, you'd better have an advisor: a faculty member who has agreed to advise your thesis work.  This relationship can sometimes be arranged before you even matriculate, often it is arranged before the quals happen, but it absolutely needs to be in place after you've finished quals, because your life for the next few years is going to be working with this person to produce a thesis.  As you might expect, the health of this relationship is extremely important to your future.
+
+=== Thesis proposal ===
+
+Once you and your advisor come up with an idea whose scope is appropriate to a PhD thesis, you will begin preliminary work on it.  You will also identify other faculty members (between 2 and 4) who will sit in judgment on the work as your thesis commitee.  The preliminary work will likely involve some proof-of-concept implementations or initial theories that form the basis of the Thesis Proposal.  This is a document and accompanying oral presentation (to your thesis committee, though often they are open to the public as well) in which you propose a body of work to perform and argue that it is original, meaningful, and tractable.  The committee will answer "yes", "no", or "yes, but please make modifications X, Y, and Z".  At this point, a "no" answer is ''extremely'' rare.  If you get a "no", it's your advisor's fault for letting the process get to that point (seriously).
+
+=== Thesis defense ===
+
+Then you go off and do the work.  Once the work is done, you write it up in a super long-form academic research paper (usually on the order of 100 pages).  You will present it orally to your thesis committee (these presentations are traditionally explicitly open to the public).  They will again answer "yes", "no", or "yes, but please made modifications A, B, and C".  Like the proposal stage, a "no" answer is extremely rare, with the same caveat given above.  A "yes" answer is also somewhat rare; usually the committee requests some additional experiments, prose, lemmas, etc.  And then you're done.  You get (to buy) a fancy gown and hat that is the symbol of your degree.  In Finland, they get swords.  I'm jealous.
+
+=== Duration ===
+
+MS degrees usually take about two years to complete.
+
+PhD degrees are much more variable, but generally within the 5-7 year range.
+
+=== Travel ===
+
+Part of performing research is reporting results; in CS, this usually happens at conferences, symposia, and workshops scattered around the calendar and around the globe.  You can sometimes get to travel quite a bit for presentations, collaborations, etc.  (Pete went the following places: Washington DC, Illinois, Oregon, São Paulo, and declined the trip to Finland.)
+
+== Cost ==
+
+The following mostly applies to PhD programs.  Masters students can get assistantships or fellowships, but it's a bit rarer.
+
+=== Stipend/tuition ===
+
+Varies somewhat by school, but support is often available in the form of teaching- and research-assistantships. Some schools guarantee funding for their PhD students for some period of time, others do not. Such an appointment usually covers both tuition as well as a stipend that covers living expenses (around $2-3k per month). In short you will get paid to go graduate school. It's probably reasonable to assume, though, that your time in grad school will be financially break-even: you won't go into debt, but you won't come out much richer either.
+
+As a PhD student, you will likely be on either a TAship or an RAship every semester, meaning your expenses are covered.  Due to the priorities of funding organizations, theory-ish students often TA more than students who work on implementation projects, which can cut into the time they have to do research and thus finish their degree.
+
+=== Teaching Assistantship (TA) ===
+
+This is often a semester-to-semester assignment, whereby you are attached to a single course and do whatever the professor for that course needs done.  You could grade homework and exams; you could hold office hours or recitation sections; you could give full-on lectures.  It varies by school, by course, and by professor.
+
+=== Research Assistantship (RA) ===
+
+If your work contributes to fulfilling a grant received by a professor, you will usually be given a research assistantship, whereby you perform research in exchange for your tuition and stipend being covered.  This arrangement is what makes people joke the grad school is like indentured servitude.
+
+=== Fellowships ===
+
+Fellowships are external sources of funding that cover the same costs as the assistantships.  The benefit of fellowships is that they come with far fewer strings attached: whereas with an assistantship you have to either TA or work on research for a specific grant, the fellowship often allows you to pursue your own agenda.  They add a great deal of flexibility to your grad school career and are an impressive entry on your CV.
+
+See [http://go.middlebury.edu/fellowships go/fellowships].
+
+Some particularly relevant (but highly competitive) fellowships include
+
+* https://www.nsfgrfp.org
+* https://ndseg.sysplus.com
+
+There are many more fellowships for CS (often sponsored by large companies, e.g. Google), although many require you to already be enrolled in graduate school. Your best approach will be to search for [https://www.google.com/search?q=CS+graduate+fellowships CS graduate fellowships].
+
+Many fellowships (in particular the NSF) specifically hope to broaden participation, meaning if you are a member of an underrepresented minority, you are especially encouraged to apply. For some fellowships, again the NSF, you can apply both as an undergraduate intending to go to graduate school and once you are in graduate school. If you are competitive, we recommend you do both.
+
+== Application ==
+
+What's it take to apply?  Find out!
+
+===Resources===
+
+* [http://www.pgbovine.net/PhD-application-tips.htm Philip Guo's Five-Minute Guide to Ph.D. Program Applications]
+* [https://www.cs.cmu.edu/~harchol/gradschooltalk.pdf Guide to Applying to Ph.D. Programs in Computer Science]
+
+=== Timeline ===
+
+Applications are usually due in or around early December. Fellowship applications (see below) may be due earlier.
+
+=== Application Components ===
+
+Applications usually consist of the following materials.
+
+==== Letters of Recommendation ====
+
+Usually three.  Professors will be your strongest letter writers (this is not an opportunity for family friends to give character references).  In order of priority, consider:
+
+* Professors with whom you've done formal research (at Midd or elsewhere, eg, on an REU);
+* Summer internship supervisor;
+* Professors with whom you've worked on other independent projects (eg, a 500-project) or substantial research-like projects (eg, a 701-project);
+* Professors in whose classes you have performed well.
+
+The last tends not to carry much weight as it duplicates the information on your transcript. However, this could be an opportunity to demonstrate your multidisciplinary background (if applying to multidisciplinary program). And in some cases, you may need a "class letter" to get to three (not uncommon).
+
+The best letters are superlative, specific and quantitative. You want to find writers who can write that kind of letter for you. The resources linked above include advice on how best to approach potential recommenders. 
+
+Help your letter writes produce the best letters possible by providing (at a minimum): a clear spreadsheet with the particulars (dues dates, method of submission, name/type of program, addressee), your personal statement (statement of purpose), CV and transcript. You want your recommender to be as specific as possible. Give them a lot of great material to work with.
+
+==== Transcript ====
+
+Obv.
+
+==== GRE ====
+
+It's the SAT for grad school.  The scores are valid for 5 years, so even if you don't intend to apply right away, consider taking it now. You will never be better at taking standardized tests than you are right now. The GRE doesn't play a big role in the application process, so don't let it stress you out. That doesn't mean don
+'t prepare. Set yourself up for success by taking available practice tests, learning about the adaptive structure of the test as a whole, learning about the typical question types, and learning unfamiliar vocabulary words.
+
+==== GRE Subject Test ====
+
+There is currently not a GRE subject test in CS like there is for other subjects.
+
+==== Statement of Purpose ====
+
+A written statement describing why you want to go to grad school and why you will be a good graduate student (and researcher). Think of being a Ph.D. student as a job, and this as the cover letter for your job application. The resources linked above have helpful advice for writing this document. The major topics to cover are: what you want to do (obtain a PhD in field X to do Y); why do you want to do that thing; and most importantly, how your past experiences and accomplishments ''show'' that you will be successful as a graduate student. While the majority of this document will be the same for each school, you will typically append a paragraph specific to each program about why you and that program would be a good fit. In that institution-specific paragraph you typically list several faculty members you would be interested in working with.
+
+=== Midd application-shepherding process in the fall ===
+
+During the Fall semester, the CS faculty will hold meetings to shepherd students through the application process.  We'll help you:
+
+* identify schools to apply to;
+* gather your application materials;
+* edit your application materials;
+* gather your letters of recommendation;
+* submit applications.
+
+== How to prepare ==
+
+* Excel in your classes.
+* Spend a summer doing research (either at Middlebury or an external REU).
+* Seek out independent research or research-like projects during the school year.
+* Do a senior thesis (CSCI 702).
+
+== FAQs ==
+
+* Can I work for a few years and then go to grad school?
+
+Yes! But unless you take a bunch of years in between, you probably still want your Midd professors to write letters so maintain those relationships. The pros for waiting include being able to save a little money beforehand, you are likely to have better sense of why you want to go to graduate school, and more practical skills with which to pursue your research. The cons are you will likely need to take a pay cut, you may have personal responsibilities that make it harder to complete graduate school and you may be several years removed from any relevant research experience.
+
+* When I apply, do I have to know what I want to research?
+
+No! You can take classes, get to know professors and their research, and figure that out when you're there. That said, in some programs (typically smaller programs) the faculty choose students during admissions and so you are admitted with the expectation that you would work with a specific faculty member in their research area. For those programs, you do need to have an idea of what research area you would be interested in, and the interests you express in your application statements play a role in the admissions process.
+
+* Do my undergraduate research experiences need to be related to what I would like to do in graduate school?
+
+No. If they happen to be - great! But more likely you will have experimented with a number of different research areas. What is important is that you can demonstrate potential as a researcher (which you can do with experience in any research area) and be able to clearly explain why you interested in a particular area.
+
+* Is there a different path I should take if I am interested in industrial research positions?
+
+No. Many industrial researchers have PhDs (and came out of the same pipeline). There are often opportunities to do internships while in graduate school. Those internships would be good stepping stones to an industry career.
+
+* Should I contact faculty I want to work with beforehand (i.e. during the application process)?
+
+There is no reason not to. That said, many of these individuals will very busy and you are unlikely to get a response. In this and in all networking situations, a "warm" introduction is better than a cold approach. Can you meet them at a conference, a summer REU or some other similar setting? All of those are likely to be more successful.
+
