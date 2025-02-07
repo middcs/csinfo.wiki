@@ -1,0 +1,39 @@
+<span style="color:green;">Basin</span> is the CS departmental general-use server. Every CS student has an account generated for them on enrollment in a course. The files and resources on basin can be accessed from any computer on or off-campus, following the proper instructions. The login credentials are the same as your Middlebury credentials. 
+(instructions below are adapted from Daniel Scharstein)
+=Accessing your files on Basin=
+If you are connecting to the campus network via wireless, choose the <span style="color:green;">MiddleburyCollege</span> network. (See the [https://mediawiki.middlebury.edu/LIS/Get_Started_with_Wireless| LIS documentation] for more detail.) If you need to access your files from off-campus, you'll need to use a [https://mediawiki.middlebury.edu/LIS/VPN_Setup_Instructions VPN connection]. VPN setup requires you to start a helpdesk ticket with ITS, excluding special circumstances.
+==Windows Users==
+To access your basin files, open <span style="color:green;">My Computer</span>. In the address bar, type <span style="color:green;">\\basin\username</span> with your username filled in. When asked for your username and password, use <span style="color:green;">MIDD\username</span> (with your username filled in), and your home directory should be shown. You can then access the files as if they are on your computer.
+
+To map basin as a network drive (like tigercat and classes), right click on <span style="color:green;">My Computer</span> and select <span style="color:green;">Map Network Drive.</span> Choose a drive letter, and type <span style="color:green;">\\basin\username</span>  into the location field. Use <span style="color:green;">MIDD\username</span> for your username. Check the Reconnect at login box if you want it to automatically connect every time you start your computer. Click OK, and your basin folder will show up as the assigned drive letter in <span style="color:green;">My Computer</span>.
+
+==Mac Users==
+Go to the finder, and select <span style="color:green;">Connect to Server</span> from the <span style="color:green;">Go</span> menu. Type <span style="color:green;">smb://basin/username</span> in the <span style="color:green;">Server Address</span> box, and click <span style="color:green;">Connect</span>. When it asks you, provide your basin username and password. Click <span style="color:green;">OK</span>, and a new Finder window will open containing your files.
+
+==Linux Users==
+If you have <span style="color:green;">Konqueror</span>, type <span style="color:green;">cifs://basin/username</span> into the location bar, and enter your username and password when prompted. If you have <span style="color:green;">Nautilus</span>, select <span style="color:green;">Connect to Server</span> from the file menu. Select <span style="color:green;">Windows Share</span> for <span style="color:green;">Service Type</span>, and enter <span style="color:green;">/username</span> under share. Click <span style="color:green;">Connect</span>, and enter your username and password when prompted. The domain doesn't matter.
+
+=Shell Access Via SSH=
+SSH provides command line access to basin. This works on-campus, and off-campus as long as you are using the college VPN.
+
+If you are interested in learning more about using SSH see these instructions: [[Useful Tools#SSH| Useful Tools: SSH]]
+
+If you need to move files across an SSH connection into basin, see here: [[Useful Tools#SCP| Useful Tools: SCP]]
+
+
+
+==Windows Users==
+The easiest way to connect through SSH is to use [[Useful_Tools#PuTTY | PuTTY]], which is a free download. Go to the [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html PuTTY download site]and select the download link called <span style="color:green;">putty.exe</span>. Download and run putty.exe. Select the SSH option, type <span style="color:green;">basin.cs.middlebury.edu</span> for the host, and click <span style="color:green;">Open</span>. Type in your username and password when prompted, and you are connected.
+
+==Mac Users==
+Open a terminal, and type <span style="color:green;">ssh username@basin.cs.middlebury.edu</span>, substituting your username. Type in your password when prompted. Typing <span style="color:green;">ssh basin</span> will also work if you are already logged in with your Middlebury credentials on a departmental or school computer.
+
+==Linux Users==
+Open a terminal, and type <span style="color:green;">ssh username@basin.cs.middlebury.edu</span>, substituting your username. Type in your password when prompted. Typing <span style="color:green;">ssh basin</span> will also work if you are already logged in with your Middlebury credentials on a departmental or school computer.
+
+=Remote Editing=
+
+Many programming text editors have extensions that support remote editing over SSH. This allows you to edit the files locally using the tools you are used to, with all of the changes actually being made on remote machine. The 'Remote - SSH' extension for VSCode is particularly nice as you can open a remote directory and the terminal will connect as well so you can compile and run code right in the editor. More detailed instructions are available in the links below:
+
+* Instructions for setting up the 'Remote - SSH` extension for [[Basin:VSCode | VSCode]]
+* Instructions for setting up the ftp-remote-edit extension for  [https://mediawiki.middlebury.edu/CS/Basin/atomftp Atom]
