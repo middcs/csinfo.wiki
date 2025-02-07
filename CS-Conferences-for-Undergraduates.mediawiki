@@ -1,0 +1,43 @@
+== CS Research Programs ==
+* [https://sc19.supercomputing.org/program/studentssc/ Students@SC], Supercomputing - interest in high performance computing (HPC)
+** [https://www.sighpc.org/for-our-community/computing4change Computing for Change] – A competition empowering people to create change through computing
+** [https://sc19.supercomputing.org/program/studentssc/student-cluster-competition/ Student Cluster Competition] – design and build small clusters, learn scientific applications, compete in a 48-hour challenge
+** [https://sc19.supercomputing.org/program/studentssc/student-volunteers/ Student Volunteers] – support the conference attendees and conference overall (partial scholarship, but mostly covered)
+* SIGGRAPH – Computer graphics industry and community
+** [https://s2019.siggraph.org/conference/programs-events/student-volunteers/ Student Volunteers] - waive registration fee and provide some scholarships
+* CVPR – Computer Vision and Pattern Recognition community
+** Student Volunteers – waived registration fee, but no travel grants
+* [http://www.ccsc.org/ Consortium for Computing Sciences in Colleges (CCSC)] – Regional Conferences
+** [http://ccscne.org/conferences/ccscne-2019/ Programming contests, poster presentations, and research contests]
+
+== Non-CS specific, but include CS research ==
+* [https://www.cur.org National Council of Undergraduate Research]
+** Includes all disciplines, strictly for undergraduate students
+** Career fairs, graduate school fairs, takes place on a college campus
+
+== Diversity/Special Interest Group ==
+* [http://tapiaconference.org/ ACM Richard Tapia Celebration of Diversity in Computing (Tapia) Conference]
+** Keynotes, workshops, career fair, birds of a feather talks
+** [http://tapiaconference.org/participate/scholarships Scholarships specific for travel]
+* [https://ghc.anitab.org Grace Hopper Celebration (GHC)]
+** Keynote speakers, career fair, on-site interviews, etc.
+** Scholarships specific for travel
+* [http://www.cmd-it.org/programs/current/student-professional-development-workshop/ Center for Minorities and People with Disabilities in IT (CMD-IT) Student Professional Development Workshop]
+** Co-located with the Tapia Conference and held prior to the start of the conference
+* [http://convention.nsbe.org National Society of Black Engineers (NBSE) National Convention]
+* [http://www.nbsc.org National Society of Blacks in Computing (NBSC) Conference]
+* [http://shpe2019.shpe.org Society of Hispanic Professional Engineers National Conference (SHPE)]
+* [http://www.aises.org American Indian Science and Engineering Society (AISES) Conference]
+
+== Scholarships/Travel Grants ==
+* [https://buildyourfuture.withgoogle.com/scholarships/google-travel-and-conference-grants/ Google Conference and Travel Scholarships]
+** Free conference registration and up to $1000 in airfare and hotel 
+* [https://women.acm.org/scholarships/ ACM-W]
+** Provides scholarships for diversity conferences such as GHC and Tapia, as well as any other computer science conference
+** One-time award
+** Awards available year-round
+* [https://careers.microsoft.com/us/en/usscholarshipprogram Microsoft Diversity Conference Scholarship]
+** Paid registration and up to $1200 for travel
+* [https://anitab.org/career-toolbox/ghc-scholarship-grants/ AnitaB.org]
+** Scholarships for undergraduates, graduate students, and faculty to Grace Hopper Celebration
+
