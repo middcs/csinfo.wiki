@@ -2,38 +2,38 @@
 
 == Installation ==
 
-Open up the Extensions pane in VSCode.
+Open up the Extensions pane in VSCode. Search for 'Remote - SSH' and click install.
 
-[[File:Vscode-extensions.png|thumb]]
-
-
-Search for 'Remote - SSH' and click install.
+<img width="960" alt="Vscode-extensions" src="https://github.com/user-attachments/assets/037da3a9-c503-4d11-be29-a6f5c2fa3024" />
 
 
 
 == Connecting ==
 Once the extension is installed, you should have a little blue tab in the lower left hand corner. 
 
-[[File:Vscode-connection-corner.png|thumb]]
+<img width="350" alt="Vscode-connection-corner" src="https://github.com/user-attachments/assets/828c6938-80a4-4b82-b23b-5d155e521ddb" />
 
 
 When you click it, a menu will open at the top of the window.
 
 
-[[File:Vscode-connection-menu.png|thumb]]
+<img width="960" alt="Vscode-connection-menu" src="https://github.com/user-attachments/assets/68b26337-a862-4fd1-ac20-7cdc269046e1" />
+
 
 Select 'Connect to host' or 'Connect current window to host...'. The first will open a new window for your connection, the other will use the current window. 
 
 Once you select one, you will be asked to enter in a hostname. 
 
-[[File:Vscode-add-host.png|thumb]]
+<img width="834" alt="Vscode-add-host" src="https://github.com/user-attachments/assets/361b9f9a-0c39-4d63-8195-21b228069270" />
+
 
 '''Option 1''': You can just type in username@basin.cs.middlebury.edu (where ''username'' is your Middlebury username) and connect directly. ''The username@ portion can be left off if the username on your local computer matches your Middlebury username.''
 
 '''Option 2''': You can configure basin as a host making it easy to return to later. Select "Configure SSH Hosts..." from the menu. It will ask which configuration file you want to edit. Look for one that looks like it is stored in ".ssh/config". If you don't have this file, it will bring up a template. 
 
 
-[[File:Vscode-ssh-template.png|thumb]]
+<img width="492" alt="Vscode-ssh-template" src="https://github.com/user-attachments/assets/4371d4d0-3759-4916-9058-f03e1adebfb8" />
+
 
 I suggest using 
 * Host "basin"
@@ -47,7 +47,8 @@ You will need to try to connect again, but this time you will see "basin" in the
 If you were successful, the lower corner should now indicate that you are connected. 
 
 
-[[File:Vscode-connceted.png|thumb]]
+<img width="218" alt="Vscode-connected" src="https://github.com/user-attachments/assets/3dbff721-6c7b-43ca-bd53-1267cc9dcc19" />
+
 
 == Working on basin ==
 
@@ -58,4 +59,6 @@ If you type C-~ (that is the control key and the tilda character) or choose "New
 
 
 == Disconnecting ==
-To disconnect, click the lower left corner again and then choose "Close Remote Connection" from the drop down menu.
+To disconnect, click the blue, lower-left corner again. Then, choose "Close Remote Connection" from the drop down menu.
+
+<img width="459" alt="Vscode-disconnect" src="https://github.com/user-attachments/assets/9d17644c-6cfa-485a-87f9-a7f86b3f4a75" />
