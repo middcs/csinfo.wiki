@@ -2,13 +2,10 @@ So you're convinced these computer things will probably be around for a while an
 
 To review, the catalog lists four different 100-level courses:
 
-- CSCI 0105: Algorithmic World
-
-- CSCI 0110: Programming through Simulation
-
-- CSCI 0145: Introduction to Computing (formerly CSCI 0101, which is still listed in some places)
-
-- CSCI 0150: Computing for the Sciences (offered every semester)
+* CSCI 0105: Algorithmic World
+* CSCI 0110: Programming through Simulation
+* CSCI 0145: Introduction to Computing (formerly CSCI 0101, which is still listed in some places)
+* CSCI 0150: Computing for the Sciences (offered every semester)
 
 
 '''Non-major classes'''
@@ -42,4 +39,3 @@ With that said, why might one consider preferring one course over another?  Befo
 '''What's different about 145?'''  It's intended to be the broadest of the already-broad introductions, and therefore provides a bit more technical context to the general lessons rather than the depth of data analysis (150).  If your goals don't specifically align with either 150, 145 is a great choice.  If 145 is full, 150 will scratch your CS itch.  But...
 
 '''What if I still can't decide?'''  Come discuss with any of the CS faculty and we will gladly help you figure things out!
-
