@@ -30,7 +30,7 @@
 * [http://www.aises.org American Indian Science and Engineering Society (AISES) Conference]
 
 == Scholarships/Travel Grants ==
-* [https://buildyourfuture.withgoogle.com/scholarships/google-travel-and-conference-grants/ Google Conference and Travel Scholarships]
+* [https://buildyourfuture.withgoogle.com/scholarships Google Conference and Travel Scholarships]
 ** Free conference registration and up to $1000 in airfare and hotel 
 * [https://women.acm.org/scholarships/ ACM-W]
 ** Provides scholarships for diversity conferences such as GHC and Tapia, as well as any other computer science conference
