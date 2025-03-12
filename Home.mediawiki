@@ -4,7 +4,6 @@
 ===Student Orgs===
 * [http://go.middlebury.edu/middleendian/ MiddleEndian], the Middlebury College Computer Science Club
 * [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women in Computer Science Club
-* [https://urstem.wixsite.com/urstem/about UR-STEM], Underrepresented in STEM
 |
 ===Tutor & Grader Info===
 *[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/ Tutor Resource Hub]
