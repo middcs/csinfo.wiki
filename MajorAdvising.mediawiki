@@ -10,8 +10,6 @@ Once you've picked an advisor, you'll fill out the form, they'll sign it, then y
 
 Once you've declared, here are the advisor's official duties...
 
-* Provide course registration PIN.  Prior to earning course credits roughly equivalent to two years of classes, you will need a PIN to register for courses on Banner.  Your advisor has this PIN.  The idea is that you and your advisor will meet, discuss the classes you plan to take, where they fit into your major and college requirements, and then they will give you the PIN.
-
 * Serve as primary source of contact regarding degree requirements.  If you have any questions about the requirements of the Computer Science degree, your advisor will either be able to answer themselves or direct you to someone who will know.
 
 * Sign degree audit form.  One semester before graduation, your advisor must sign the College's degree audit form, which testifies that you are on track to complete the requirements for your declared major.  This form is also available from the [http://www.middlebury.edu/offices/academic/records/Forms/stuforms Registrar].  After getting the form signed by your advisor, you must take it to the department chair for final approval.
