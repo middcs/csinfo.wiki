@@ -12,8 +12,8 @@
 ===Technical Guides===
 * [[Basin |Using Basin]]
 * [[CS312 Software | Installing CS312 Software]]
-* [https://mediawiki.middlebury.edu/LIS/VPN_Setup_Instructions VPN Setup]
-* [https://mediawiki.middlebury.edu/LIS/GO#Create_your_own_GO_shortcuts Making Your Own Go Link]
+* [[VPN setup instructions | https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=136]]
+* [[go-link setup instructions | https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=501#create_your_own]]
 |}
 == Major Resources ==
 {|
