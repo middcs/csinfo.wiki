@@ -2,7 +2,7 @@ Here are some answers to common questions about the purpose of and logistics sur
 
 ==== Who can take it? ====
 
-Technically anyone, but we generally reserve it for students who have exhausted the major and/or who wish to pursue specific directions of study that lie within computer science but outside the normal course offerings.
+Technically anyone, but we generally reserve it for students who have taken all the courses offered in their area of interest and want to push themselves further.
 
 ==== How do I take it? ====
 
@@ -14,7 +14,7 @@ That is for you and the advisor to decide as part of your discussions before off
 
 ==== Why might a professor decline? ====
 
-One reason is load.  Advising projects and theses can be a lot of work, and a general rule of thumb is that more than two per semester is placing unreasonable expectations on the faculty member.  Additionally, if a professor anticipates a particularly busy semester for other reasons, they may wish to balance it out by declining to take independent study and thesis students.
+One reason is load.  Advising projects and theses can be a lot of work, and a general rule of thumb is that more than two per semester is an unreasonable amount of work for the faculty member.  Additionally, if a professor anticipates a particularly busy semester for other reasons, they may wish to balance it out by declining to take independent study and thesis students.
 
 Alternatively, after hearing about your planned course of study, a professor might deem themselves insufficiently familiar with your area of interest to provide the kind of guidance expected in advanced study.
 
