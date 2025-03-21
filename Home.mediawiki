@@ -22,6 +22,7 @@
 * [[MajorAdvising|Advice on picking an advisor and duties relative to advising]]
 * [[WhichIntroCourse|Which introductory course should you take?  CS 145?  CS 150?  CS 190?]]
 * [[NavigatingTheMajor|Navigating the Computer Science Major at Middlebury]]
+* [[Theses-in-computer-science|Theses in computer science]]
 * [[IndependentStudy|Independent study in computer science]]
 |
 ===Additional Opportunities===
