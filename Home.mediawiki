@@ -4,9 +4,9 @@
 ===Student Orgs===
 * [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women and Nonbinary in Computer Science Club
 |
-===Tutor & Grader Info===
-*[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/ Tutor Resource Hub]
-*[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/faqs.html CS Tutoring & Grading FAQ's]
+===Course Assistant & Grader Info===
+*[[Course-Assistant-and-Grader-Resources | Resources]]
+*[[Course-Assistant-and-Grader-Resources| FAQs]]
 
 |
 ===Technical Guides===
