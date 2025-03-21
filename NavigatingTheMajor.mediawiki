@@ -197,7 +197,7 @@ Electives: Systems Programming (315), Operating Systems (4xx), Networks (431), C
 
 ==== Thesis ====
 
-TODO: what? why? how? who?
+See [[Theses-in-computer-science]]
 
 ==== Traveling Abroad ====
 
