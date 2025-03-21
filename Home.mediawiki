@@ -2,25 +2,18 @@
 {|
 |
 ===Student Orgs===
-* [http://go.middlebury.edu/middleendian/ MiddleEndian], the Middlebury College Computer Science Club
-* [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women in Computer Science Club
+* [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women and Nonbinary in Computer Science Club
 |
 ===Tutor & Grader Info===
 *[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/ Tutor Resource Hub]
 *[https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/faqs.html CS Tutoring & Grading FAQ's]
-*[[Zoom Tutoring | Tutor Zoom Assistance]]
 
 |
 ===Technical Guides===
-* [https://www.cs.middlebury.edu/~pjohnson/guides/linux/ Installing Linux in VirtualBox]
 * [[Basin |Using Basin]]
 * [[CS312 Software | Installing CS312 Software]]
-|
-
-
 * [https://mediawiki.middlebury.edu/LIS/VPN_Setup_Instructions VPN Setup]
 * [https://mediawiki.middlebury.edu/LIS/GO#Create_your_own_GO_shortcuts Making Your Own Go Link]
-* [[Useful Tools]]
 |}
 == Major Resources ==
 {|
