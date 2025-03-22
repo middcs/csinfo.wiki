@@ -8,8 +8,6 @@ You may observe that much of this information is available (though without comme
 
 The computer science major requires 11 courses in total.  Students may follow the traditional track, for which all courses are taken within the Computer Science Department, or they may opt for the interdisciplinary track, in which students can explore courses in other departments that contain a significant computational component.
 
-==== Traditional Track ====
-
 These courses are required for completion of a Computer Science major:
 
 * any one 100-level course (101, 150, or 190) ''or'' AP computer science;
@@ -29,14 +27,6 @@ Students might be able to waive some courses required for the major.  In all cas
 Separately, for any CS course with prerequisities, you may discuss with the professor whether your previous experience obviates the need for you to fulfill the prereq.  If the professor decides you have otherwise fulfilled the prerequisites for their course, this does not mean you need to take one less course to fulfill the requirements for the major.  In contrast, if the chair approves a waiver for the 100-level course or, eg, 201, you would indeed take fewer courses to fulfill the major.
 
 Finally, of course, you are more than welcome (and encouraged!) to take more courses than are explicitly required.
-
-==== Interdisciplinary Track (by permission only) ====
-
-Students who wish to explore the application of computer science to other disciplines are welcome to propose an ''interdiscplinary focus''.  In this case, the student will take all the specific courses required for the traditional track, except for Theory of Computation (301), but will instead select ''five'' electives, which may be offered by other departments, that feature a significant computational component.  As courses in other departments change in availability and content, these decisions will be made on a case-by-case basis.  If you are interested in this track, please discuss your ideas with your major advisor.
-
-As described in the officially-published major requirements, you will need to submit to the department a proposal for your plan by the end of your third semester.  This should include the classes you want to take as well as a description of the overarching computational theme that connects them.  Some of the electives may be CS courses numbered 300 and above.
-
-''TODO: examples''
 
 ==== Honors ====
 
