@@ -3,6 +3,7 @@
 |
 ===Student Orgs===
 * [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women and Nonbinary in Computer Science Club
+* [https://middlebury.presence.io/organization/midddev MiddDev] Helping the Midd Community through software development
 |
 ===Course Assistant & Grader Info===
 *[[Course-Assistant-and-Grader-Resources | Resources]]
