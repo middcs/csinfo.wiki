@@ -39,6 +39,8 @@ Given the major requirements as outlined above, there are two major concerns in 
 
 ==== Prerequisites ====
 
+*SK note: I think we should get rid of all of the text and just have the diagram, except for maybe special cases like 145/146. Students can get all of this information from the catalog/banner/cs website.*
+
 All 100-level courses have no prerequisites of any kind.
 
 All 200-level courses require you to have completed a 100-level course or AP computer science.  (In the case of the latter, see the department chair.)
