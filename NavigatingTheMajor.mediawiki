@@ -209,7 +209,7 @@ Some students arrive at Middlebury knowing they want to study computer science, 
 | Sr || elective             || elective
 |}
 
-A 12th course for honors could be taken any of the final three semesters.
+
 
 
 ==== Basic, late start ====
@@ -229,7 +229,6 @@ Some students don't accept the full glory that is computer science until later i
 | Sr || two electives       || 312 and an elective
 |}
 
-Unfortunately, to get the 12th course required for honors, you would have to take three CS courses in a single semester, which might be tough.  If you are considering this, consult with your advisor over which three courses to take: some combinations will be extraordinarily strenuous!
 
 ==== Systems focus ====
 
@@ -248,7 +247,6 @@ Should you wish to concentrate on systems, the scheduling of systems electives c
 | Sr || elective    || Networks (431) or Operating Systems (414)
 |}
 
-A 12th course for honors could be taken Senior fall.
 
 ==== Thesis ====
 
@@ -267,7 +265,7 @@ As described [[NavigatingTheMajor#Thesis|above]], students interested in researc
 | Sr || 702 and an elective || elective
 |}
 
-While not shown in the above table, 702 would ''also'' need to be taken in Senior winter to finish the thesis.  A 12th course for honors could be taken Junior fall or Senior spring.
+While not shown in the above table, 702 would ''also'' need to be taken in Senior winter to finish the thesis. 
 
 ==== Traveling abroad ====
 
@@ -301,5 +299,5 @@ Alternatively, to travel Junior spring:
 | Sr || 301 and an elective || 312 and an elective
 |}
 
-In either case, scheduling a 12th elective required for honors might entail taking three CS courses in a single semester.  As above, check with your advisor before choosing courses, because particular combinations could be especially onerous.
+As above, check with your advisor before choosing courses, because particular combinations could be especially onerous.
 
