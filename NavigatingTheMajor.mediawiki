@@ -40,26 +40,7 @@ As described in the officially-published major requirements, you will need to su
 
 ==== Honors ====
 
-===== Matriculated in or after Fall 2020 =====
-Students pursuing either track are eligible for honors.  In all cases, a student must have
-
-* earned a grade of B or better in the senior seminar (CSCI 701);
-* taken a 5th CSCI elective numbered 300 or above and a GPA of 3.5 or higher (for ''honors'');
-* completed a two-semester (fall-winter or winter-spring) thesis (CSCI 702) in addition to four electives and a GPA of 3.7 or higher (for ''high honors'');
-* completed a two-semester (fall-winter or winter-spring) thesis (CSCI 702) in addition to four electives and a GPA of 3.9 or higher (for ''highest honors'')
-
-===== Matriculated before Fall 2020 =====
-Students pursuing either track are eligible for honors.  In all cases, a student must have
-
-* earned a grade of B or better in the senior seminar (CSCI 701), which entails a significant independent project;
-* taken an extra CSCI elective numbered 300 or above in addition to the 11 courses required for the major; and
-* participated in department extra-curricular or service activities, such as tutoring, grading, sysadmin work, student-faculty research, programming competitions, or club management.
-
-For ''honors'', a student must earn a major GPA of 3.5.
-
-For ''high honors'', a student must earn a major GPA of 3.7 and complete a senior thesis (CSCI 702), which counts as the 12th course.
-
-For ''highest honors'', a student must earn a major GPA of 3.9 and complete a senior thesis (CSCI 702), which counts as the 12th course.
+Honors designations are based on outstanding work in several electives or in a thesis.
 
 
 == Course Offerings ==
