@@ -152,11 +152,11 @@ If you have any doubts about what class you can substitute, double-check with yo
 
 ==== Theory ====
 
-Theoretical computer science asks questions like ''what is computable?'' and ''what are the limits of computation?''  Generally speaking, theoretical computer science features much more math than either applications or systems.  If you enjoy asking (and answering) existential, philosophical questions about computer science, this is likely the category for you.
+Theoretical computer science asks questions like ''what is computable?'' and ''what are the limits of computation?''  and ''what are the minimal resources needed to solve a problem?'' Generally speaking, theoretical computer science features much more math than either applications or systems.  If you enjoy asking (and answering) existential, philosophical questions about computer science, this is likely the category for you.
 
-If you particularly enjoy Theory of Computation (301) and Algorithms and Complexity (302), you should consider electives in this category.
+If you particularly enjoy Theory of Computation (301) or Algorithms and Complexity (302), you should consider electives in this category.
 
-Electives: Advanced Algorithms (441), Cryptography (463), Artificial Intelligence (311), Machine Learning (451).
+Electives: Advanced Algorithms (441), Cryptography (463), Artificial Intelligence (311), Machine Learning (451), Quantum Computing (333), Computational Complexity (401).
 
 ==== Applications ====
 
