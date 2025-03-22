@@ -12,7 +12,6 @@
 |
 ===Technical Guides===
 * [[Basin |Using Basin]]
-* [[CS312 Software | Installing CS312 Software]]
 * [[VPN setup instructions | https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=136]]
 * [[go-link setup instructions | https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=501#create_your_own]]
 |}
