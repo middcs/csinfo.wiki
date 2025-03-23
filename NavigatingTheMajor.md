@@ -19,17 +19,16 @@ One of MATH218 or MATH228 may be substituted for a CS elective. Depending on whe
 Students might be able to waive some courses required for the major. In all cases, students must discuss their situation with the department chair.
 
 * A student may waive the 100-level requirement if they have taken AP Computer Science A or have significant previous programming experience.
-* A student may waive Data Structures (201) if they have exceptionally significant previous programming experience.
-* A student may waive Math Foundations (200) if they have taken Probability (MATH310) or Operations Research (MATH318) or ''both'' Linear Algebgra (MATH200) and Graph Theory (MATH247).
+* A student may waive CSCI201 "Data Structures" if they have exceptionally significant previous programming experience.
+* A student may waive CSCI200 "Math Foundations" if they have taken MATH301 Probability or MATH318 Operations Research or ''both'' MATH200 Linear Algebra and MATH247 Graph Theory.
 
-Separately, for any CS course with prerequisities, you may discuss with the professor whether your previous experience obviates the need for you to fulfill the prereq.  If the professor decides you have otherwise fulfilled the prerequisites for their course, this does not mean you need to take one less course to fulfill the requirements for the major. In contrast, if the chair approves a waiver for the 100-level course or, eg, 201, you would indeed take fewer courses to fulfill the major.
+The above list of waiver scenarios reduce the number of courses required for the major. Separately, a faculty member may waive the prerequisites for a course they are teaching. If you think your previous experience satisfies the prerequisites, we encourage you to discuss your background with the professor teaching the course. A prerequisite waiver does not change the courses required for the CS major.
 
 Finally, of course, you are more than welcome (and encouraged!) to take more courses than are explicitly required.
 
 ==== Honors ====
 
 Honors designations are based on outstanding work in several electives or in a thesis.
-
 
 == Course Offerings ==
 
