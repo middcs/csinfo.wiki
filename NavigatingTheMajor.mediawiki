@@ -1,30 +1,28 @@
-This page reviews the requirements for the Computer Science major at Middlebury College (including both the traditional and interdisciplinary tracks); outlines the expected schedule of course offerings; and, given individual interests and scheduling constraints, offers advice on which courses to take and when to take them.
+This page reviews the requirements for the Computer Science major at Middlebury College; outlines the expected schedule of course offerings; and, given individual interests and scheduling constraints, offers advice on which courses to take and when to take them.
 
-This document is intended to answer frequently asked questions about navigating the major; for further insight, please talk to department faculty directly.
+This document is intended to answer frequently asked questions about navigating the major; for further insight, please talk to the department faculty directly.
 
-You may observe that much of this information is available (though without commentary) on the official department website; if you notice any discrepancies, please let us know.
+You may observe that much of this information is available (though without commentary) on the department website. That department website represents the official requirements and will prevail in the case a discrepancy (if you do notice a discrepancy let us know so we can fix it immediately).
 
 == Requirements ==
 
-The computer science major requires 11 courses in total.  Students may follow the traditional track, for which all courses are taken within the Computer Science Department, or they may opt for the interdisciplinary track, in which students can explore courses in other departments that contain a significant computational component.
+The following courses are required to complete a Computer Science major:
 
-These courses are required for completion of a Computer Science major:
+* Any one of CSCI145, CSCI146 or CSCI190 (or previously offered CSCI101 and CSCI150) ''or'' AP Computer Science A;
+* All three of Math Foundations of Computer Science (200), Data Structures (201), and Computer Architecture (202);
+* Both of Theory of Computation (301) and Algorithms and Complexity (302);
+* Four computer-science electives numbered CSCI303 and above; and
+* One additional Responsible Computing course. A list of pre-approved Responsible Computing courses is maintained by the department.
 
-* any one 100-level course (101, 150, or 190) ''or'' AP computer science;
-* all three 200-level courses: Math Foundations of Computer Science (200), Data Structures (201), and Computer Architecture (202);
-* both core 300-level courses: Theory of Computation (301) and Algorithms and Complexity (302);
-* four computer-science electives numbered 300 and above; and
-* one additional Responsible Computing course. A list of pre-approved Responsible Computing courses is maintained by the department.
+One of MATH218 or MATH228 may be substituted for a CS elective. Depending on when you started at Middlebury, other MATH courses may be substituted for CS electives.
 
-Outside the department, one of Linear Algebra (MATH 0200) and Numerical Analysis (MATH 0228) may be taken as an elective.
+Students might be able to waive some courses required for the major. In all cases, students must discuss their situation with the department chair.
 
-Students might be able to waive some courses required for the major.  In all cases, students must discuss their situation with the department chair.
-
-* A student may waive the 100-level requirement if they have taken AP Computer Science or have significant previous programming experience.
+* A student may waive the 100-level requirement if they have taken AP Computer Science A or have significant previous programming experience.
 * A student may waive Data Structures (201) if they have exceptionally significant previous programming experience.
-* A student may waive Math Foundations (200) if they have taken Probability (MATH 310) or Operations Research (MATH 318) or ''both'' Linear Algebgra (MATH 200) and Graph Theory (MATH 247).
+* A student may waive Math Foundations (200) if they have taken Probability (MATH310) or Operations Research (MATH318) or ''both'' Linear Algebgra (MATH200) and Graph Theory (MATH247).
 
-Separately, for any CS course with prerequisities, you may discuss with the professor whether your previous experience obviates the need for you to fulfill the prereq.  If the professor decides you have otherwise fulfilled the prerequisites for their course, this does not mean you need to take one less course to fulfill the requirements for the major.  In contrast, if the chair approves a waiver for the 100-level course or, eg, 201, you would indeed take fewer courses to fulfill the major.
+Separately, for any CS course with prerequisities, you may discuss with the professor whether your previous experience obviates the need for you to fulfill the prereq.  If the professor decides you have otherwise fulfilled the prerequisites for their course, this does not mean you need to take one less course to fulfill the requirements for the major. In contrast, if the chair approves a waiver for the 100-level course or, eg, 201, you would indeed take fewer courses to fulfill the major.
 
 Finally, of course, you are more than welcome (and encouraged!) to take more courses than are explicitly required.
 
