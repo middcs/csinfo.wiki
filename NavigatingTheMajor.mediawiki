@@ -8,11 +8,11 @@ You may observe that much of this information is available (though without comme
 
 The following courses are required to complete a Computer Science major:
 
-* Any one of CSCI145, CSCI146 or CSCI190 (or previously offered CSCI101 and CSCI150) ''or'' AP Computer Science A;
-* All three of Math Foundations of Computer Science (200), Data Structures (201), and Computer Architecture (202);
-* Both of Theory of Computation (301) and Algorithms and Complexity (302);
+* Any one of CSCI145 "Introduction to Computing", CSCI146 "Intensive Introduction to Computing" or CSCI190 "Computing through Simulation" (or previously offered CSCI101 and CSCI150) ''or'' AP Computer Science A;
+* All three of CSCI200 "Math Foundations of Computer Science", CSCI201 "Data Structures", and CSCI202 "Computer Architecture";
+* Both of CSCI301 "Theory of Computation" and CSCI302 "Algorithms and Complexity";
 * Four computer-science electives numbered CSCI303 and above; and
-* One additional Responsible Computing course. A list of pre-approved Responsible Computing courses is maintained by the department.
+* One additional Responsible Computing course. A list of [pre-approved Responsible Computing courses](https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses) is maintained by the department.
 
 One of MATH218 or MATH228 may be substituted for a CS elective. Depending on when you started at Middlebury, other MATH courses may be substituted for CS electives.
 
