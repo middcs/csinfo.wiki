@@ -12,6 +12,4 @@ If you have any other questions regarding employment, visit the Student Employme
 
 [Culturally Informed Peer-to-Peer Learning Training slides](https://drive.google.com/file/d/1rq_1uzUmrH5EFdxiOmkRI0JqvYGatVFj/view?usp=sharing)
 
-[Tutor training materials](https://drive.google.com/drive/folders/1L62FrwZK_ClBdQX-KP--9NUQ7xUozS8n?usp=sharing)
-
 [Post-tutoring feedback form links](https://www.cs.middlebury.edu/~mcannavo/tutor_site_f21/feedback_forms.html)
