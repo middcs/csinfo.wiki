@@ -2,7 +2,7 @@ This page reviews the requirements for the Computer Science major at Middlebury 
 
 This document is intended to answer frequently asked questions about navigating the major; for further insight, please talk to the department faculty directly.
 
-You may observe that much of this information is available (though without commentary) on the department website. That department website represents the official requirements and will prevail in the case a discrepancy (if you do notice a discrepancy let us know so we can fix it immediately).
+You may observe that much of this information is available (though without commentary) on the department website. That department website represents the official requirements and will prevail in the case of a discrepancy (if you do notice a discrepancy let us know so we can fix it immediately).
 
 == Requirements ==
 
@@ -32,62 +32,33 @@ Honors designations are based on outstanding work in several electives or in a t
 
 == Course Offerings ==
 
-Given the major requirements as outlined above, there are two major concerns in figuring out which course(s) to take in a particular semester: which courses are actually offered and which courses require you to have already completed others.
+Given the major requirements as outlined above, there are two major concerns in figuring out which course(s) to take in a particular semester: which courses are actually offered and any sequencing required by prerequisites.
 
-==== Prerequisites ====
+=== Course Scheduling and Prerequisites ===
 
-''SK note: I think we should get rid of all of the text re: prereqs and just have the diagram, except for maybe special cases like 145/146. Students can get all of this information from the catalog/banner/cs website.''
+Note that the following ''is a goal not a guarantee''. Due to staffing fluctuations not all courses will be taught on the schedule listed below. Always consult the catalog for the current course offerings.
 
-All 100-level courses have no prerequisites of any kind.
+All required courses will be offered every semester. Electives are generally offered every 2 years, except for the following, which are offered more frequently:
+* CSCI312 "Software Development" will be offered 3 out of every 4 semesters.
+* CSCI315 "Systems Programming" will be offered every Fall Semester.
+* One of CSCI414 "Advanced Operating Systems" and CSCI431 "Computer Networks" will be offered every Spring Semester.
+* CSCI311 "Artificial Intelligence", CSCI451 "Machine Learning" and CSCI457 "Natural Language Processing" will each be offered once per year.
 
-All 200-level courses require you to have completed a 100-level course or AP computer science.  (In the case of the latter, see the department chair.)
+Review the catalog for specific prerequisites. Some particular prerequisites that might require advanced planning:
+* CSCI451 "Machine Learning" requires MATH200 "Linear Algebra"
+* CSCI414 "Advanced Operating Systems" and CSCI431 "Computer Networks" requires CSCI315 "Systems Programming"
 
-Computer Architecture (202) requires previous completion of Data Structures (201).
+==== Winter Term ====
 
-Both Theory of Computation (301) and Algorithms and Complexity (302) require previous completion of Mathematical Foundations of Computer Science (200).
+Historically one or more CS electives have been offered during Winter term. However, those offerings can be highly variable. We would not suggest depending on completing electives during Winter term. 
 
-Software Development (312) requires previous completion of Data Structures (201) and either previous completion of or concurrent enrollment in Mathematical Foundations of Computer Science (200).
+== Advice for Picking Courses ==
 
-Systems Programming (315) and Embedded Systems (435) require previous completion of Computer Architecture (202).
+=== Immediately after CSCI1XX ====
 
-The advanced systems electives, Operating Systems (4xx) and Networks (431), require previous completion of Systems Programming (315).
+Both of CSCI200 "Math Foundations of Computing" and CSCI201 "Data Structures" are required for the CS major and are a good next step. It is not uncommon for students to take both. If you are planning on only taking one CS courses, we suggest you take CSCI201 "Data Structures". CSCI201 is a strict prerequisite for CSCI202 "Computer Architecture" so, if you take CSCI201 and then decide you want to continue with CS, you can take CSCI200 and CSCI202 the following semester. Further, CSCI201 will "unlock" more electives.
 
-Advanced Algorithms (441) requires, unsurprisingly, Algorithms (302).
-
-Image Processing (452), Computer Vision (453), Computer Graphics (461), and Machine Learning (451) require Linear Algebra (MATH 200).
-
-Most topic electives require completion of some combination of the three 200-level courses
-
-[http://www.cs.middlebury.edu/~schar/dept/docs/Navigating-CS-major-2018.pdf Here is a link] to a diagram that shows you the different prerequisites.
-
-===== Advice =====
-
-Based on these pre-requisites, if, in the semester after taking your intro course 1xx, you are considering taking two CS courses, we suggest you continue with 200 and 201 (see sample schedules [[NavigatingTheMajor#Sample Schedules|below]]). If instead you are thinking of taking only one CS course, then we suggest you take 201. 
-This is because 201 is a strict prerequisite for 202 so, if you take 201 and then decide you want to continue with CS, you can take 200 and 202 the following semester.
-
-==== Schedule ====
-
-Please note that the contents of this section are not ''guarantees'', they are ''expectations''.  It is entirely likely that, due to staffing issues, some courses may not be taught on precisely the schedule described below.  As always, check with your advisor before depending on it!
-
-All required courses, plus thesis work, will be offered every semester.  Specifically:
-
-* CSCI 101: Introduction to Computing
-* CSCI 150: Computing for the Sciences
-* CSCI 200: Mathematical Foundations of Computer Science
-* CSCI 201: Data Structures
-* CSCI 202: Computer Architecture
-* CSCI 301: Theory of Computation 
-* CSCI 302: Algorithms and Complexity
-
-The following electives are considered sufficiently important that we intend to offer them on a regular schedule.  Again, this is our ''intended'' schedule, and is subject to staffing issues.
-
-* Software Development (CSCI 312) will be taught every Spring Semester.
-* Systems Programming (CSCI 315) will be taught every Fall Semester.
-* One of Operating Systems (CSCI 4xx) and Networks (CSCI 431) will be offered every Spring Semester.
-
-The availability of all other electives depends on staffing; schedules for a given academic year will usually be set in the summer preceding.
-
-==== Advice ====
+=== Constructing your CS Path ===
 
 Beyond the seven specific courses required for the major, the department offers many electives by which students can tailor their computer science education.  Broadly speaking, computer science is often broken up into three major categories: theory, applications, and systems.  Descriptions of each follow, including lists of classes that usually fall under each, as well as some commentary that might help you decide where to focus.  As always, please refer to your advisor for more detailed, personal recommendations and advice (that's why they're called "advisors").
 
@@ -95,49 +66,7 @@ Please note that some courses may "fit" under multiple categories under differen
 
 Please also note that you are free to choose any electives from any category to fulfill the elective requirement.  You need not focus on any one category!
 
-==== Substituting CS courses ====
 
-There are some courses that you can use to substitute for CS courses if you decide to do so. Please refer to the table below.
-
-{| class="wikitable"
-|-
-! Matriculated
-! Can use to substitute for CSCI 200 
-! Can use ONE as CS elective 
-|-
-! Before Fall 2020
-|MATH 310
-
-MATH 318
-
-MATH 200 '''and''' MATH 247
-||MATH 200
-
-MATH 216
-
-MATH 218
-
-MATH 228
-|-
-! In or after Fall 2020
-|''Only with approval of dept. chair''
-||MATH 216 (not MATH 118)
-
-MATH 218
-        
-MATH 228   
-|-
-! In or after Fall 2022
-|''Only with approval of dept. chair''
-|MATH 218
-        
-MATH 228   
-|}
-
-'''Notes:'''
-* '''Double dipping courses:''' From the handbook: "A course will meet the requirements of more than one major for the same student if that specific course is listed by number and name, in the departments' course listings, as specifically required for both majors. Up to two courses implicitly or explicitly listed as generic or categorical requirements of both majors will also meet the requirements of more than one major for the same student. A course may count toward a student's major or minor, but not toward both. A course counted toward one minor may not be counted toward an additional minor".
-
-If you have any doubts about what class you can substitute, double-check with your CS advisor or ask a CS faculty.
 
 ==== Theory ====
 
