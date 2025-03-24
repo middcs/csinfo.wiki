@@ -94,7 +94,7 @@ Electives: Systems Programming (315), Operating Systems (414), Networks (431), C
 
 ==== Thesis ====
 
-See [[Theses-in-computer-science]]
+See [https://middlebury.figshare.com/search?q=computer%20science past theses in computer science]
 
 ==== Traveling Abroad ====
 
