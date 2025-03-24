@@ -94,6 +94,7 @@ Electives: Systems Programming (315), Operating Systems (414), Networks (431), C
 
 ==== Thesis ====
 
+Students interested in research or who wish to consider graduate school are strongly recommended to write a thesis. Such students should also strongly consider spending a summer on-campus doing research with a faculty member.
 See [https://middlebury.figshare.com/search?q=computer%20science past theses in computer science]
 
 ==== Traveling Abroad ====
