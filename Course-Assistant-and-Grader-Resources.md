@@ -6,7 +6,7 @@ If you have any other questions regarding employment, visit the Student Employme
 
 
 
-[Kick-off meeting slides](https://docs.google.com/presentation/d/18PQX2ixRvCryDciIgEWJ302At093uUrt_SzCES_CfC4/edit?usp=sharing)
+[Kick-off meeting slides](https://drive.google.com/drive/folders/1ecOF1OhfEOcmMDiBiqQPMfvhhRQARghH?usp=sharing)
 
 [Effective Tutor Training slides](https://docs.google.com/presentation/d/1sp6kQIX1gvGuAKcj0zapSg1fvnCjjmZwoQPXIHO2d6E/edit?usp=sharing)
 
