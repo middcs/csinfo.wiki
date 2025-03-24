@@ -54,7 +54,7 @@ The advanced systems electives, Operating Systems (4xx) and Networks (431), requ
 
 Advanced Algorithms (441) requires, unsurprisingly, Algorithms (302).
 
-Image Processing (452), Computer Vision (453), and Computer Graphics (461) require Linear Algebra (MATH 200).
+Image Processing (452), Computer Vision (453), Computer Graphics (461), and Machine Learning (451) require Linear Algebra (MATH 200).
 
 Most topic electives require completion of some combination of the three 200-level courses
 
@@ -76,7 +76,7 @@ All required courses, plus thesis work, will be offered every semester.  Specifi
 * CSCI 200: Mathematical Foundations of Computer Science
 * CSCI 201: Data Structures
 * CSCI 202: Computer Architecture
-* CSCI 301: Theory of Computation (but not Spring 2017)
+* CSCI 301: Theory of Computation 
 * CSCI 302: Algorithms and Complexity
 
 The following electives are considered sufficiently important that we intend to offer them on a regular schedule.  Again, this is our ''intended'' schedule, and is subject to staffing issues.
@@ -153,7 +153,7 @@ If you are interested in writing programs that people can use, you should consid
 
 If you particularly enjoy Data Structures (201) and just ''writing code'', you should consider electives in this category.
 
-Electives: Software Development (312), Computer Graphics (461), Image Processing (452), Computer Vision (453), Bioinformatics Algorithms (321), Programming Languages (313), Functional Programming (413), Information Visualization (465), Usable Mobile Interfaces (466), Biometrics (454).
+Electives: Software Development (312), Computer Graphics (461), Image Processing (452), Computer Vision (453), Bioinformatics Algorithms (321), Programming Languages (313), Functional Programming (413), Information Visualization (465), Usable Mobile Interfaces (466), Biometrics (454), and Machine Learning (451).
 
 ==== Systems ====
 
@@ -245,6 +245,45 @@ Should you wish to concentrate on systems, the scheduling of systems electives c
 |}
 
 
+==== Data science focus ====
+
+Data science is the study and application of methods for learning insight from data. Data science intersects topics in artificial intelligence, statistics, machine learning, mathematics, and algorithms. Although Middlebury does not currently offer a major or minor in data science, it is possible to focus on data science within the CS major by selecting certain electives. Regularly-offered Middlebury CS courses relevant to data science include: 
+
+* CSCI 311: Artificial Intelligence
+* CSCI 321: Bioinformatics Algorithms
+* CSCI 451: Machine Learning
+* CSCI 457: Natural Language Processing
+
+Each of these courses is typically offered at least once every 2-3 years. There may be additional electives related to data science offered on an irregular basis during the semester or Winter Term. 
+
+In addition to the CS requirements, students interested in data science are strongly advised to prioritize courses in mathematics and statistics:
+
+* MATH 121 (Calculus I) and MATH 200 (Linear Algebra) are required for several CS electives, including CS 451: Machine Learning. 
+* MATH 122 (Calculus II), MATH 223 (Calculus III), and MATH 310 (Probability) are all recommended courses which provide useful insight for understanding the workings of algorithms in AI and machine learning. None of these courses, however, are prerequisites for courses in the CS major. 
+* STAT 116 (Introduction to Statistical Science) or STAT 201 (Advanced Introduction to Statistical and Data Sciences) are highly recommended for students interested in focusing in data science. Other recommended courses include STAT 211 (Regression) and STAT 219 (Time Series Analysis). STAT 218: Statistical Learning is not recommended for students who intend to take CSCI 0451: Machine Learning due to content overlap. 
+
+Two notes on CSCI 0451: Machine Learning: 
+
+* This course is usually only accessible for students in their senior year. 
+* The most recent instructor of CS 451 (Phil Chodrow) enforces the MATH 200 (Linear Algebra) prerequisite without exception. Students who have been waived out of CS 200 can use their waiver in CS 451, but MATH 200 is still required. 
+
+The following sample schedule assumes an early start in both math and CS. 
+
+{| class="wikitable"
+|-
+! Year !! Fall !! Spring
+|-
+| Fr || 101 or 150 and Calculus I (Math 121)  || 200 and 201
+|-
+| So || 202 and Linear Algebra (Math 200)         || 302 and Advanced Introduction to Statistical and Data Sciences (STAT 201)
+|-
+| Ju || 301 and Artificial Intelligence (311) || Bioinformatics Algorithms (323) and Natural Language Processing (457)
+|-
+| Sr || 312    || Machine Learning (451)
+|}
+
+
+
 ==== Thesis ====
 
 As described [[NavigatingTheMajor#Thesis|above]], students interested in research or who wish to consider graduate school, are strongly recommended to write a thesis.  (Such students should also strongly consider spending a summer on-campus doing research with a faculty member, as well!)  The following schedule therefore includes CSCI 702.
@@ -257,7 +296,7 @@ As described [[NavigatingTheMajor#Thesis|above]], students interested in researc
 |-
 | So || 200 and 201         || 202 and an elective
 |-
-| Ju || 301                 || 302 and 312
+| Ju || 301 and an elective                || 302 and 312
 |-
 | Sr || 702 and an elective || elective
 |}
