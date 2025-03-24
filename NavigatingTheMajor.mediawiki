@@ -12,7 +12,7 @@ The following courses are required to complete a Computer Science major:
 * All three of CSCI200 "Math Foundations of Computer Science", CSCI201 "Data Structures", and CSCI202 "Computer Architecture";
 * Both of CSCI301 "Theory of Computation" and CSCI302 "Algorithms and Complexity";
 * Four computer-science electives numbered CSCI303 and above; and
-* One additional Responsible Computing course. A list of [https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses pre-approved Responsible Computing courses] is maintained by the department.
+* One additional Responsible Computing course, that involves significant learning related to the social/societal impacts of computing. A list of [https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses pre-approved Responsible Computing courses] is maintained by the department.
 
 One of MATH218 or MATH228 may be substituted for a CS elective. Depending on when you started at Middlebury, other MATH courses may be substituted for CS electives.
 
@@ -20,7 +20,7 @@ Students might be able to waive some courses required for the major. In all case
 
 * A student may waive the 100-level requirement if they have taken AP Computer Science A or have significant previous programming experience.
 * A student may waive CSCI201 "Data Structures" if they have exceptionally significant previous programming experience.
-* A student may waive CSCI200 "Math Foundations" if they have taken MATH301 Probability or MATH318 Operations Research or ''both'' MATH200 Linear Algebra and MATH247 Graph Theory.
+* A student may waive CSCI200 "Math Foundations" if they have significant experience with mathematical proofs, as well with several of the other topics covered in the course (e.g. combinatorics, probability, graph theory). Please discuss your prior mathematical experience with the current 200 instructor to determine if you can waive CSCI200.
 
 The above list of waiver scenarios reduce the number of courses required for the major. Separately, a faculty member may waive the prerequisites for a course they are teaching. If you think your previous experience satisfies the prerequisites, we encourage you to discuss your background with the professor teaching the course. A prerequisite waiver does not change the courses required for the CS major.
 
@@ -67,15 +67,6 @@ Please note that some courses may "fit" under multiple categories under differen
 Please also note that you are free to choose any electives from any category to fulfill the elective requirement.  You need not focus on any one category!
 
 
-
-==== Theory ====
-
-Theoretical computer science asks questions like ''what is computable?'' and ''what are the limits of computation?''  and ''what are the minimal resources needed to solve a problem?'' Generally speaking, theoretical computer science features much more math than either applications or systems.  If you enjoy asking (and answering) existential, philosophical questions about computer science, this is likely the category for you.
-
-If you particularly enjoy Theory of Computation (301) or Algorithms and Complexity (302), you should consider electives in this category.
-
-Electives: Advanced Algorithms (441), Cryptography (463), Artificial Intelligence (311), Machine Learning (451), Quantum Computing (333), Computational Complexity (401).
-
 ==== Applications ====
 
 If you are interested in writing programs that people can use, you should considering electives in this category.  This may include writing web applications, mobile phone applications, games, and so on.  By taking courses in this category, you will write a great deal of code, in the process of learning new programming languages, new development environments, and new application domains (eg, mobile, web, scientific computing).
@@ -83,6 +74,15 @@ If you are interested in writing programs that people can use, you should consid
 If you particularly enjoy Data Structures (201) and just ''writing code'', you should consider electives in this category.
 
 Electives: Software Development (312), Computer Graphics (461), Image Processing (452), Computer Vision (453), Bioinformatics Algorithms (321), Programming Languages (313), Functional Programming (413), Information Visualization (465), Usable Mobile Interfaces (466), Biometrics (454), and Machine Learning (451).
+
+==== Theory ====
+
+If you are interested in writing good (efficient/correct) programs, you should consider courses in this category. Theoretical computer science asks questions like ''what are the minimal resources needed to solve a problem?'' and ''what is computable?'' and ''what are the limits of computation?''  Generally speaking, theoretical computer science features much more math than either applications or systems.
+
+If you enjoy Algorithms and Complexity (302) or Theory of Computation (301), you should consider electives in this category.
+
+Electives: Advanced Algorithms (441), Cryptography (463), Artificial Intelligence (311), Machine Learning (451), Quantum Computing (333), Computational Complexity (401).
+
 
 ==== Systems ====
 
