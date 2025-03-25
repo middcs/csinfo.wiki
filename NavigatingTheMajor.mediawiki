@@ -127,7 +127,7 @@ Some students arrive at Middlebury knowing they want to study computer science, 
 |-
 ! Year !! Fall !! Spring
 |-
-| Fr || 101 or 150           || 200 and 201
+| Fr || 145 or 146          || 200 and 201
 |-
 | So || 202                  || 302 and an elective
 |-
@@ -149,7 +149,7 @@ Some students don't accept the full glory that is computer science until later i
 |-
 | Fr || none                || none      
 |-
-| So || 101 or 150          || 200 and 201
+| So || 145 or 146          || 200 and 201
 |-
 | Ju || 202 and 301         || 302 and an elective
 |-
@@ -165,7 +165,7 @@ Should you wish to concentrate on systems, the scheduling of systems electives c
 |-
 ! Year !! Fall !! Spring
 |-
-| Fr || 101 or 150  || 200 and 201
+| Fr || 145 or 146  || 200 and 201
 |-
 | So || 202         || 302 and an elective
 |-
@@ -203,7 +203,7 @@ The following sample schedule assumes an early start in both math and CS.
 |-
 ! Year !! Fall !! Spring
 |-
-| Fr || 101 or 150 and Calculus I (Math 121)  || 200 and 201
+| Fr || 145 or 146 and Calculus I (Math 121)  || 200 and 201
 |-
 | So || 202 and Linear Algebra (Math 200)         || 302 and Advanced Introduction to Statistical and Data Sciences (STAT 201)
 |-
@@ -222,7 +222,7 @@ As described [[NavigatingTheMajor#Thesis|above]], students interested in researc
 |-
 ! Year !! Fall !! Spring
 |-
-| Fr || 101 or 150          || 101 or 150
+| Fr || 145 or 146          || 145 or 146
 |-
 | So || 200 and 201         || 202 and an elective
 |-
@@ -241,7 +241,7 @@ Students who travel abroad usually (but not always) do so in their junior year. 
 |-
 ! Year !! Fall !! Spring
 |-
-| Fr || 101 or 150          || 101 or 150
+| Fr || 145 or 146          || 145 or 146
 |-
 | So || 200 and 201         || 202 and 302
 |-
@@ -256,7 +256,7 @@ Alternatively, to travel Junior spring:
 |-
 ! Year !! Fall !! Spring
 |-
-| Fr || 101 or 150          || 101 or 150
+| Fr || 145 or 146          || 145 or 146
 |-
 | So || 200 and 201         || 202
 |-
