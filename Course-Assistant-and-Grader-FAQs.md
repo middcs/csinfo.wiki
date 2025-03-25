@@ -1,6 +1,6 @@
 * How many course assistants (CAs) and graders get hired each semester?
 
-  Each semester, the Middlebury Computer Science Department hires approximately 50 student CAs and graders.
+  Each semester, the Middlebury Computer Science Department hires approximately 40-50 student CAs and graders.
 
 * Who chooses the CAs and graders?
 
