@@ -1,5 +1,5 @@
 <span style="color:green;">Basin</span> is the CS departmental general-use server. Every CS student has an account generated for them on enrollment in a course. The files and resources on basin can be accessed from any computer on or off-campus, following the proper instructions. The login credentials are the same as your Middlebury credentials. 
-(instructions below are adapted from Daniel Scharstein)
+<!--- (instructions below are adapted from Daniel Scharstein) --->
 =Accessing your files on Basin=
 If you are connecting to the campus network via wireless, choose the <span style="color:green;">MiddleburyCollege</span> network. (See the [https://mediawiki.middlebury.edu/LIS/Get_Started_with_Wireless| LIS documentation] for more detail.) If you need to access your files from off-campus, you'll need to use a [https://mediawiki.middlebury.edu/LIS/VPN_Setup_Instructions VPN connection]. VPN setup requires you to start a helpdesk ticket with ITS, excluding special circumstances.
 ==Windows Users==
