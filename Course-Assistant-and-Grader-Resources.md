@@ -12,4 +12,4 @@ If you have any other questions regarding employment, visit the Student Employme
 
 [Culturally Informed Peer-to-Peer Learning Training slides](https://drive.google.com/file/d/1rq_1uzUmrH5EFdxiOmkRI0JqvYGatVFj/view?usp=sharing)
 
-[Post-tutoring feedback form links](https://github.com/middcs/csinfo/wiki/Course-Assistant-Post-Help%E2%80%90Session-Feedback-Forms)
+[Post help-session feedback form links](https://github.com/middcs/csinfo/wiki/Course-Assistant-Post-Help%E2%80%90Session-Feedback-Forms)
