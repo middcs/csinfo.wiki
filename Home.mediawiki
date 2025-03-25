@@ -7,7 +7,7 @@
 |
 ===Course Assistant & Grader Info===
 *[[Course-Assistant-and-Grader-Resources | Resources]]
-*[[Course-Assistant-and-Grader-Resources| FAQs]]
+*[[Course-Assistant-and-Grader-FAQs| FAQs]]
 
 |
 ===Technical Guides===
