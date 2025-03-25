@@ -20,8 +20,8 @@
 
 * How many hours can I expect to work?
 
-  CAs are usually assigned a single two-hour shift each week. Sometimes CAs have multiple shifts, but only if they are available to do so. CAs may also be hired to provide in-class help, which may add an additional hour per week. Graders work anywhere from 1-4 hours per week, depending on the grading workload.
+  CAs are usually assigned a single two-hour shift each week. Sometimes CAs have multiple shifts, but only if they are available to do so. CAs may also be hired to provide in-class help, which may add an additional hour per week. Graders work a varying number of hours per week, depending on the grading workload of the particular course.
 
 * How do I apply?
 
-  Well before the semester begins, all students who are enrolled in a CS course or who have declared a CS major or minor will receive an email from the department containing instructions to apply. You’ll need to fill out the Google Form as well as the PeopleAdmin application.
+  Well before the semester begins, all students who are enrolled in a CS course or who have declared a CS major or minor will receive an email from the department containing instructions to apply. You’ll need to fill out the Google Form as well as the Workable application.
