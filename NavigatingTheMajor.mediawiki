@@ -66,18 +66,18 @@ Both of CSCI 200 "Math Foundations of Computing" and CSCI 201 "Data Structures" 
 
 Beyond the seven specific courses required for the major, the department offers many electives by which students can tailor their computer science education.  Broadly speaking, computer science is often broken up into three major categories: theory, applications, and systems.  Descriptions of each follow, including lists of classes that usually fall under each, as well as some commentary that might help you decide where to focus.  As always, please refer to your advisor for more detailed, personal recommendations and advice (that's why they're called "advisors").
 
-Please note that some courses may "fit" under multiple categories under different situations.  For example, Programming Languages (313) could be considered either Theory or Applications; Cryptography (463) could be considered either Theory or Systems; and Compiler Design (433) could be considered either Theory, Applications, or Systems, depending on who is teaching the course in question.
+Please note that some courses may "fit" under multiple categories under different situations.  For example, ''Programming Languages (313)'' could be considered either Theory or Applications; ''Cryptography (463)'' could be considered either Theory or Systems; and ''Compiler Design (433)'' could be considered either Theory, Applications, or Systems, depending on who is teaching the course in question.
 
 Please also note that you are free to choose any electives from any category to fulfill the elective requirement.  You need not focus on any one category!
 
 
 ==== Applications ====
 
-If you are interested in writing programs that people can use, you should considering electives in this category.  This may include writing web applications, mobile phone applications, games, and so on.  By taking courses in this category, you will write a great deal of code, in the process of learning new programming languages, new development environments, and new application domains (eg, mobile, web, scientific computing).
+If you are interested in writing programs that people can use, you should considering electives in this category.  This may include writing web applications, mobile phone applications, games, and so on.  By taking courses in this category, you will write a great deal of code, in the process of learning new programming languages, new development environments, and new application domains (e.g., mobile, web, scientific computing).
 
 If you particularly enjoy Data Structures (201) and just ''writing code'', you should consider electives in this category.
 
-Electives: Software Development (312), Computer Graphics (461), Image Processing (452), Computer Vision (453), Bioinformatics Algorithms (321), Programming Languages (313), Functional Programming (413), Information Visualization (465), Usable Mobile Interfaces (466), Biometrics (454), and Machine Learning (451).
+'''Electives:''' Software Development (312), Computer Graphics (461), Image Processing (452), Computer Vision (453), Bioinformatics Algorithms (321), Programming Languages (313), Functional Programming (413), Information Visualization (465), Usable Mobile Interfaces (466), Biometrics (454), and Machine Learning (451).
 
 ==== Theory ====
 
@@ -85,7 +85,7 @@ If you are interested in writing good (efficient/correct) programs, you should c
 
 If you enjoy Algorithms and Complexity (302) or Theory of Computation (301), you should consider electives in this category.
 
-Electives: Advanced Algorithms (441), Cryptography (463), Artificial Intelligence (311), Machine Learning (451), Quantum Computing (333), Computational Complexity (401).
+'''Electives:''' Advanced Algorithms (441), Cryptography (463), Artificial Intelligence (311), Machine Learning (451), Quantum Computing (333), Computational Complexity (401).
 
 
 ==== Systems ====
@@ -94,7 +94,7 @@ Systems deals with how the computers we use on a daily basis actually ''work''. 
 
 If you particularly enjoy Computer Architecture (202) and learning about the deep, dark guts of systems, you should consider electives in this category.
 
-Electives: Systems Programming (315), Operating Systems (414), Networks (431), Crash Course in System Security (1005), Compiler Design (433), Embedded Systems (435). 
+'''Electives:''' Systems Programming (315), Operating Systems (414), Networks (431), Crash Course in System Security (1005), Compiler Design (433), Embedded Systems (435). 
 
 ==== Thesis ====
 
@@ -115,7 +115,7 @@ Due to the frequency with which the core courses are offered, there is significa
 
 * Take either Software Development (312) or Systems Programming (315), ideally by the end of your third year.
 
-* If you take multiple CS courses in a single semester, try to balance a theory-heavy course (eg, 200, 301, 302) with a more applied course.
+* If you take multiple CS courses in a single semester, try to balance a theory-heavy course (e.g., 200, 301, 302) with a more applied course.
 
 Scheduling constraints like traveling abroad, completing a senior thesis, or getting a late start on the major may introduce some complications.  Talk with your advisor for further advice specific to your situation.
 
