@@ -56,9 +56,11 @@ Historically one or more CS electives have been offered during Winter term. Howe
 
 == Advice for Picking Courses ==
 
-=== Immediately after CSCI1XX ===
+=== Immediately after CSCI 1XX ===
 
-Both of CSCI200 "Math Foundations of Computing" and CSCI201 "Data Structures" are required for the CS major and are a good next step. It is not uncommon for students to take both at the same time. If you are planning on only taking one CS courses, we suggest you take CSCI201 "Data Structures". CSCI201 is a strict prerequisite for CSCI202 "Computer Architecture" so, if you take CSCI201 and then decide you want to continue with CS, you can take CSCI200 and CSCI202 the following semester. Further, CSCI201 will "unlock" more electives.
+Both of CSCI 200 "Math Foundations of Computing" and CSCI 201 "Data Structures" are required for the CS major and are a good next step. It is not uncommon for students to take both at the same time. 
+
+'''If you are planning on only taking one CS courses''', we suggest you '''take CSCI 201 "Data Structures"'''. CSCI 201 is a '''strict prerequisite''' for CSCI 202 "Computer Architecture" so, if you take CSCI 201 and then decide you want to continue with CS, you can take CSCI 200 and CSCI 202 the following semester. Further, CSCI201 will "unlock" more electives (check the "Navigating the CS major" handout [https://www.middlebury.edu/college/academics/computer-science/resources here]).
 
 === Constructing your CS Path ===
 
