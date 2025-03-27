@@ -1,20 +1,20 @@
-This page reviews the requirements for the Computer Science major at Middlebury College; outlines the expected schedule of course offerings; and, given individual interests and scheduling constraints, offers advice on which courses to take and when to take them.
+This page reviews the requirements for the Computer Science major at Middlebury College, outlines the expected schedule of course offerings, and, given individual interests and scheduling constraints, offers advice on which courses to take and when to take them.
 
-This document is intended to answer frequently asked questions about navigating the major; for further insight, please talk to the department faculty directly.
+This document is intended to answer frequently asked questions about navigating the major. For further insight, please talk to the department faculty directly.
 
-You may observe that much of this information is available (though without commentary) on the department website. That department website represents the official requirements and will prevail in the case of a discrepancy (if you do notice a discrepancy let us know so we can fix it immediately).
+You may observe that much of this information is available (though without commentary) on the [https://www.middlebury.edu/college/academics/computer-science department website]. That department website represents the '''official requirements''' and will prevail in the case of a discrepancy (if you do notice a discrepancy let us know so we can fix it immediately).
 
 == Requirements ==
 
-The following courses are required to complete a Computer Science major:
+If you '''matriculated in Fall 2022 or later''', the following courses are required to complete a Computer Science major (check [https://www.middlebury.edu/college/academics/computer-science/requirements here] for prior requirements):
 
-* Any one of CSCI145 "Introduction to Computing", CSCI146 "Intensive Introduction to Computing", or previously offered CSCI101, CSCI150, or CSCI190, ''or'' AP Computer Science A;
-* All three of CSCI200 "Math Foundations of Computer Science", CSCI201 "Data Structures", and CSCI202 "Computer Architecture";
-* Both of CSCI301 "Theory of Computation" and CSCI302 "Algorithms and Complexity";
-* Four computer-science electives numbered CSCI303 and above; and
-* One additional Responsible Computing course, that involves significant learning related to the social/societal impacts of computing. A list of [https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses pre-approved Responsible Computing courses] is maintained by the department.
+* '''Any one''' of CSCI145 "Introduction to Computing", CSCI146 "Intensive Introduction to Computing" ''or'' AP Computer Science A (see below);
+* '''All three''' of CSCI200 "Math Foundations of Computer Science", CSCI201 "Data Structures", and CSCI202 "Computer Architecture";
+* '''Both''' of CSCI301 "Theory of Computation" and CSCI302 "Algorithms and Complexity";
+* '''Four (4)''' computer-science electives numbered CSCI303 and above; and
+* '''One additional Responsible Computing course''', that involves significant learning related to the social/societal impacts of computing. A list of [https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses pre-approved Responsible Computing courses] is maintained by the department.
 
-One of MATH228 or MATH328 may be substituted for a CS elective. Depending on when you started at Middlebury, other MATH courses may be substituted for CS electives.
+'''One (1)''' of MATH228 or MATH328 may be substituted for a CS elective. Depending on when you started at Middlebury, other MATH courses may be substituted for CS electives (check [https://www.middlebury.edu/college/academics/computer-science/requirements here] for details).
 
 Students might be able to waive some courses required for the major. In all cases, students must discuss their situation with the department chair.
 
