@@ -8,11 +8,11 @@ You may observe that much of this information is available (though without comme
 
 If you '''matriculated in Fall 2022 or later''', the following courses are required to complete a Computer Science major (check [https://www.middlebury.edu/college/academics/computer-science/requirements here] for prior requirements):
 
-* '''Any one''' of CSCI145 "Introduction to Computing", CSCI146 "Intensive Introduction to Computing" ''or'' AP Computer Science A (see below);
+* '''Any one''' of CSCI145 "Introduction to Computing", CSCI146 "Intensive Introduction to Computing";
 * '''All three''' of CSCI200 "Math Foundations of Computer Science", CSCI201 "Data Structures", and CSCI202 "Computer Architecture";
 * '''Both''' of CSCI301 "Theory of Computation" and CSCI302 "Algorithms and Complexity";
 * '''Four (4)''' computer-science electives numbered CSCI303 and above; and
-* '''One additional Responsible Computing course''', that involves significant learning related to the social/societal impacts of computing. A list of [https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses pre-approved Responsible Computing courses] is maintained by the department.
+* '''One additional''' Responsible Computing course, that involves significant learning related to the social/societal impacts of computing. A list of [https://www.middlebury.edu/college/academics/computer-science/resources#responsible-computing-courses pre-approved Responsible Computing courses] is maintained by the department.
 
 '''One (1)''' of MATH228 or MATH328 may be substituted for a CS elective. Depending on when you started at Middlebury, other MATH courses may be substituted for CS electives (check [https://www.middlebury.edu/college/academics/computer-science/requirements here] for details).
 
@@ -22,7 +22,9 @@ Students might be able to waive some courses required for the major. In all case
 * A student may waive CSCI201 "Data Structures" if they have exceptionally significant previous programming experience.
 * A student may waive CSCI200 "Math Foundations" if they have significant experience with mathematical proofs, as well with several of the other topics covered in the course (e.g. combinatorics, probability, graph theory). Please discuss your prior mathematical experience with the current 200 instructor to determine if you can waive CSCI200.
 
-The above list of waiver scenarios reduce the number of courses required for the major. Separately, a faculty member may waive the prerequisites for a course they are teaching. If you think your previous experience satisfies the prerequisites, we encourage you to discuss your background with the professor teaching the course. A prerequisite waiver does not change the courses required for the CS major.
+The above list of waiver scenarios '''reduces the number of courses required for the major'''. 
+
+Separately, a faculty member may waive the prerequisites for a course they are teaching. If you think your previous experience satisfies the prerequisites, we encourage you to discuss your background with the professor teaching the course. '''A prerequisite waiver does not change the courses required for the CS major'''.
 
 Finally, of course, you are more than welcome (and encouraged!) to take more courses than are explicitly required.
 
