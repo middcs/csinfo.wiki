@@ -99,7 +99,7 @@ If you particularly enjoy Computer Architecture (202) and learning about the dee
 ==== Thesis ====
 
 Students interested in research or who wish to consider graduate school are strongly recommended to write a thesis. Such students should also strongly consider spending a summer on-campus doing research with a faculty member.
-See [https://middlebury.figshare.com/search?q=computer%20science past theses in computer science]
+See [https://middlebury.figshare.com/search?q=computer%20science past theses in computer science] and see [[Theses-in-computer-science]] for more details.
 
 ==== Traveling Abroad ====
 
