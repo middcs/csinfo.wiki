@@ -1,15 +1,14 @@
 ==Community Resources==
-{|class="wikitable"
-|
+{|
+|style="vertical-align:top;"
 ===Student Orgs===
 * [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women and Nonbinary in Computer Science Club
 * [https://middlebury.presence.io/organization/midddev MiddDev] Helping the Midd Community through software development
-|
+|style="vertical-align:top;"
 ===Course Assistant & Grader Info===
 *[[Course-Assistant-and-Grader-Resources | Resources]]
 *[[Course-Assistant-and-Grader-FAQs| FAQs]]
-
-|
+|style="vertical-align:top;"
 ===Technical Guides===
 * [[Basin |Using Basin]]
 * [[VPN setup instructions | https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=136]]
