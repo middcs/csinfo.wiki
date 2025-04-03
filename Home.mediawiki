@@ -1,5 +1,5 @@
 ==Community Resources==
-{|style="vertical-align:top;"
+{|- style="vertical-align:top;"
 |
 ===Student Orgs===
 * [http://go.middlebury.edu/wics/ WICS++], Middlebury's Women and Nonbinary in Computer Science Club
