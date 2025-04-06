@@ -7,7 +7,7 @@ The course offerings are subject to change, and the information provided here is
 In the tables below:
 
 - _RC_ - responsible computing
-- unless otherwise specified, all courses have one (1) section
+- unless otherwise specified (e.g. x2), all courses have one (1) section
 
 ## Academic Year 2025-2026
 
@@ -16,11 +16,11 @@ In the tables below:
 | Fall 2025                                | Winter 2026                                          | Spring 2026                                      |
 | ---------------------------------------- | ---------------------------------------------------- | ------------------------------------------------ |
 | _Core courses:_                          | _Don't count towards Major/Minor:_                   | _Core courses:_                                  |
-| 200 - Math Foundations (2 sections)      | 2xx - Applied Data Science (RC) - Chodrow & Lindermn | 200 - Math Foundations (2 sections)              |
-| 201 - Data Structures (2 sections)       |                                                      | 201 - Data Structures (2 sections)               |
-| 202 - Computer Architecture              |                                                      | 202 - Computer Architecture (2 sections)         |
+| 200 - Math Foundations x2                | 2xx - Applied Data Science (RC) - Chodrow & Lindermn | 200 - Math Foundations x2                        |
+| 201 - Data Structures x2                 |                                                      | 201 - Data Structures x2                         |
+| 202 - Computer Architecture              |                                                      | 202 - Computer Architecture x2                   |
 | 301 - Theory of Computation              |                                                      | 301 - Theory of Computation                      |
-| 302 - Algorithms                         |                                                      | 302 - Algorithms (2 sections)                    |
+| 302 - Algorithms                         |                                                      | 302 - Algorithms x2                              |
 |                                          |                                                      |                                                  |
 | _Electives:_                             | _Electives:_                                         | _Electives:_                                     |
 | 311 - Artificial Intelligence (RC) - Das | 390 - Agent-Based Modelling (RC) - Dickerson         | 312 - Software Development - Biester             |
