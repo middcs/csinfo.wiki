@@ -60,6 +60,8 @@ Historically one or more CS electives have been offered during Winter term. Howe
 
 ## Advice for Picking Courses
 
+![Core courses in the CS major](core_courses.png)
+
 ### Immediately after CSCI 1XX
 
 Both of CSCI 200 "Math Foundations of Computing" and CSCI 201 "Data Structures" are required for the CS major and are a good next step. It is not uncommon for students to take both at the same time.
