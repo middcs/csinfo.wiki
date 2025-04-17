@@ -28,5 +28,6 @@ In the tables below:
 | 315 - System Programming<br>&emsp;_Swenton_       |                                                               | 425 - Computational Geometry<br>&emsp;_Dickerson_         |
 | 333 - Quantum Computing<br>&emsp;_Kimmel_         |                                                               | 451 - Machine Learning (RC)<br>&emsp;_Chodrow_            |
 | 435 - Embedded Systems<br>&emsp;_Vaccari_         |                                                               | 457 - Natural Language Processing (RC)<br>&emsp;_Biester_ |
-| 465 - Computer Graphics<br>&emsp;_Caplan_         |                                                               |                                                           |
+| 461 - Computer Graphics<br>&emsp;_Caplan_         |                                                               |                                                           |
+| 465 - Information Visualization<br>&emsp;_Andrews_|                                                               |                                                           |
 | 702 - Thesis (Part 1)                             | 702 - Thesis (Part 2)                                         |                                                           |
