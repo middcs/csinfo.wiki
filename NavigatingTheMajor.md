@@ -49,14 +49,44 @@ All required courses will be offered every semester. Electives are generally off
 - One of CSCI414 "Advanced Operating Systems" and CSCI431 "Computer Networks" will be offered every Spring Semester.
 - CSCI311 "Artificial Intelligence", CSCI451 "Machine Learning" and CSCI457 "Natural Language Processing" will each be offered once per year.
 
-Review the catalog for specific prerequisites. Some particular prerequisites that might require advanced planning:
-
-- CSCI451 "Machine Learning" requires MATH200 "Linear Algebra"
-- CSCI414 "Advanced Operating Systems" and CSCI431 "Computer Networks" requires CSCI315 "Systems Programming"
-
 #### Winter Term
 
 Historically one or more CS electives have been offered during Winter term. However, those offerings can be highly variable. We would not suggest depending on completing electives during Winter term.
+
+#### Elective courses prerequisites
+
+Always review the catalog and the [course](https://www.middlebury.edu/college/academics/computer-science/courses) page on the CS Department website, for the most up-to-date information.
+
+| Course                                  | CS prerequisites | Other prerequisites |
+| --------------------------------------- | ---------------- | ------------------- |
+| 311 - Artificial Intelligence           | 200, 201         |                     |
+| 312 - Software Development              | 200, 201         |                     |
+| 313 - Programming Languages             | 200, 202         |                     |
+| 315 - Systems Programming               | 202              |                     |
+| 318 - OOP & GUI Application Development | 202              |                     |
+| 321 - Bioinformatics Algorithms         | 201              |                     |
+| 333 - Quantum Computing                 | 200              | or MATH 0200        |
+| 390 - Spatial Agent-Based Modeling      | 201              |                     |
+| 401 - Computational Complexity          | 301              |                     |
+| 414 - Advanced Operating Systems        | 315              |                     |
+| 416 - Parallel Computing                | 202              |                     |
+| 422 - Geometric Modeling                | 202              | MATH 0200           |
+| 425 - Computational Geometry            | 200, 201         |                     |
+| 431 - Computer Networks                 | 200, 315         |                     |
+| 433 - Compiler Design                   | 202, 301         |                     |
+| 435 - Embedded Systems                  | 202              |                     |
+| 442 - Network Science                   | 302              | MATH 0200           |
+| 451 - Machine Learning                  | 200, 201         | MATH 0200           |
+| 452 - Image Processing                  | 201              | MATH 0200           |
+| 455 - Drone Robotics                    | 200, 201         |                     |
+| 457 - Natural Language Processing       | 102? or 200, 201 |                     |
+| 461 - Computer Graphics                 | 200, 202         |                     |
+| 465 - Information Visualization         | 201              |                     |
+| 466 - Usable Mobile Interfaces          | 312              |                     |
+| 467 - Generative Art                    | 201              |                     |
+| 1050 - Crash Course in System Security  | 202              |                     |
+| 1051 - Deep Learning                    | 200, 201         | MATH 0200           |
+| 1052 - Randomized Algorithms            | 200, 302         | MATH 0200           |
 
 ## Advice for Picking Courses
 
