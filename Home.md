@@ -15,7 +15,12 @@ Below are additional resources that you may find useful:
 
 You can always anonymously give feedback to our department: [Climate Feedback Form](Climate%20feedback)
 
-## Course assistant and grader resources
+## Need some help with homework?
+
+- [Drop-in Course Assistant Hours](https://go.middlebury.edu/cshelp)
+- [Q-Center](https://www.middlebury.edu/teaching-learning-research/student-resources/qcenter)
+
+## Resources for course assistants and grader
 
 - [Resources](Course-Assistant-and-Grader-Resources)
 - [FAQs](Course-Assistant-and-Grader-FAQs)
