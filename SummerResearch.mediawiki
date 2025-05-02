@@ -18,3 +18,9 @@ Summer research internships usually last between 10 and 12 weeks, though the pre
 
 * [http://www.middlebury.edu/academics/resources/ctlr/students/uro/summerprogram Summer Research at Middlebury (Undergraduate Research Office)] is the place to find authoritative information on the summer program in general.
 
+==== Research Opportunities Outside Middlebury ====
+
+* [https://sparc.cra.org/ CRA Conquer] - General Information about CS Research
+
+* [https://www.nsf.gov/funding/initiatives/reu/search?unitid=5049 NSF REUs] (National Science Foundation Research Experiences for Undergraduates)
+
