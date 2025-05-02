@@ -13,6 +13,8 @@ Below are additional resources that you may find useful:
 - [Independent study](IndependentStudy)
 - [Summer research](SummerResearch)
 
+## Have Feedback for the CS Department
+
 You can always anonymously give feedback to our department: [Climate Feedback Form](Climate%20feedback)
 
 ## Need some help with homework?
