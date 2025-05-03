@@ -17,12 +17,15 @@ Below are additional resources that you may find useful:
 
 You can always anonymously give feedback to our department: [Climate Feedback Form](Climate%20feedback)
 
-## Need some help with homework?
+## Have a question? Need some help?
 
+- [Professor Office Hours](https://www.middlebury.edu/college/academics/computer-science/faculty-and-staff)
 - [Drop-in Course Assistant Hours](https://go.middlebury.edu/cshelp)
+- [Smith' Office Hours](https://smithgakuya.com/)
+- [Noah's Office Hours](https://noahrizika.github.io/office-hours.html)
 - [Q-Center](https://www.middlebury.edu/teaching-learning-research/student-resources/qcenter)
 
-## Resources for course assistants and grader
+## Resources for course assistants and graders
 
 - [Resources](Course-Assistant-and-Grader-Resources)
 - [FAQs](Course-Assistant-and-Grader-FAQs)
@@ -38,7 +41,7 @@ You can always anonymously give feedback to our department: [Climate Feedback Fo
 - [VPN setup instructions](https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=136)
 - [go-link setup instructions](https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=501#create_your_own)
 
-## Addistional opportunities
+## Additional opportunities
 
 - [Studying abroad as a Computer Science Major (and getting credit for CS courses taken at another institution)](StudyAbroad)
 - [CS Conferences for Undergraduates](CS%20Conferences%20for%20Undergraduates)
