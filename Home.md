@@ -24,6 +24,7 @@ You can always anonymously give feedback to our department: [Climate Feedback Fo
 - [Smith' Office Hours](https://smithgakuya.com/)
 - [Noah's Office Hours](https://noahrizika.github.io/office-hours.html)
 - [Q-Center](https://www.middlebury.edu/teaching-learning-research/student-resources/qcenter)
+- [CS Library Guide](https://middlebury.libguides.com/csci)
 
 ## Resources for course assistants and graders
 
@@ -40,6 +41,8 @@ You can always anonymously give feedback to our department: [Climate Feedback Fo
 - [Using Basin](Basin)
 - [VPN setup instructions](https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=136)
 - [go-link setup instructions](https://support.gmhec.org/TDClient/47/middlebury/KB/ArticleDet?ID=501#create_your_own)
+- [ITS](https://www.middlebury.edu/information-technology-services)
+
 
 ## Additional opportunities
 
