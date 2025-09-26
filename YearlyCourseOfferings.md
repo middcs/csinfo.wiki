@@ -24,7 +24,7 @@ In the tables below:
 |                                                    |                                                               |                                                           |
 | _Electives:_                                       | _Electives:_                                                  | _Electives:_                                              |
 | 311 - Artificial Intelligence (RC)<br>&emsp;_Das_  | 390 - Agent-Based Modelling (RC)<br>&emsp;_Dickerson_         | 312 - Software Development<br>&emsp;_Biester_             |
-| 312 - Software Development<br>&emsp;_Andrews_      | xxx - Computer Vision<br>&emsp;_Wehrwein_                     | 321 - Bioinformatics Algorithms (RC)<br>&emsp;_Linderman_ |
+| 312 - Software Development<br>&emsp;_Andrews_      | 1053 - Computer Vision<br>&emsp;_Wehrwein_                    | 321 - Bioinformatics Algorithms (RC)<br>&emsp;_Linderman_ |
 | 333 - Quantum Computing<br>&emsp;_Kimmel_          |                                                               | 425 - Computational Geometry<br>&emsp;_Dickerson_         |
 | 435 - Embedded Systems<br>&emsp;_Vaccari_          |                                                               | 451 - Machine Learning (RC)<br>&emsp;_Chodrow_            |
 | 461 - Computer Graphics<br>&emsp;_Caplan_          |                                                               | 457 - Natural Language Processing (RC)<br>&emsp;_Biester_ |
