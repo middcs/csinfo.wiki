@@ -11,7 +11,7 @@ In the tables below:
 
 ## Academic Year 2025-2026
 
-[2025-10-24 - Middlebury College Computer Science Course Preview Winter-Spring 2026 (PDF)](./Fa25-2026-CS-Preview.pdf)
+[2025-10-24 - Middlebury College Computer Science Course Preview Winter-Spring 2026 (PDF)](./Fa25-2026-CS-Preview.pdf)  
 [2025-03-28 - Middlebury College Computer Science Course Preview 2025-2026 (PDF)](./Sp25-2025-2026-CS-Preview.pdf)
 
 | Fall 2025                                          | Winter 2026                                                     | Spring 2026                                               |
