@@ -17,7 +17,7 @@ In the tables below:
 | Fall 2025                                          | Winter 2026                                                     | Spring 2026                                               |
 | -------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------- |
 | _Core courses:_                                    | _Don't count towards Major/Minor:_                              | _Core courses:_                                           |
-| 200 - Math Foundations of Computing x2             | 1010 - Applied Data Science (RC)<br>&emsp;_Chodrow & Linderman_ | 200 - Math Foundations of Computing                       |
+| 200 - Math Foundations x2                          | 1010 - Applied Data Science (RC)<br>&emsp;_Chodrow & Linderman_ | 200 - Math Foundations                                    |
 | 201 - Data Structures x2                           |                                                                 | 201 - Data Structures x2                                  |
 | 202 - Computer Architecture                        |                                                                 | 202 - Computer Architecture                               |
 | 301 - Theory of Computation                        |                                                                 | 301 - Theory of Computation                               |
