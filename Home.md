@@ -22,7 +22,6 @@ You can always anonymously give feedback to our department: [Climate Feedback Fo
 - [Professor Office Hours](https://www.middlebury.edu/college/academics/computer-science/faculty-and-staff)
 - [Drop-in Course Assistant Hours](https://go.middlebury.edu/cshelp)
 - [Smith' Office Hours](https://smithgakuya.com/)
-- [Noah's Office Hours](https://noahrizika.github.io/office-hours.html)
 - [Q-Center](https://www.middlebury.edu/teaching-learning-research/student-resources/qcenter)
 - [CS Library Guide](https://middlebury.libguides.com/csci)
 
