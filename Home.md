@@ -28,7 +28,6 @@ You can always anonymously give feedback to our department: [Climate Feedback Fo
 
 ## Resources for course assistants and graders
 
-- [Resources](Course-Assistant-and-Grader-Resources)
 - [FAQs](Course-Assistant-and-Grader-FAQs)
 
 ## Student organizations
