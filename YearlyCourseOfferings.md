@@ -17,17 +17,17 @@ In the tables below:
 | Fall 2025                                          | Winter 2026                                                     | Spring 2026                                               |
 | -------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------- |
 | _Core courses:_                                    | _Don't count towards Major/Minor:_                              | _Core courses:_                                           |
-| 200 - Math Foundations x2                          | 1010 - Applied Data Science (RC)<br>&emsp;_Chodrow & Linderman_ | 200 - Math Foundations x2                                 |
+| 200 - Math Foundations of Computing x2             | 1010 - Applied Data Science (RC)<br>&emsp;_Chodrow & Linderman_ | 200 - Math Foundations of Computing                       |
 | 201 - Data Structures x2                           |                                                                 | 201 - Data Structures x2                                  |
-| 202 - Computer Architecture                        |                                                                 | 202 - Computer Architecture x2                            |
+| 202 - Computer Architecture                        |                                                                 | 202 - Computer Architecture                               |
 | 301 - Theory of Computation                        |                                                                 | 301 - Theory of Computation                               |
-| 302 - Algorithms                                   |                                                                 | 302 - Algorithms x2                                       |
+| 302 - Algorithms and Complexity                    |                                                                 | 302 - Algorithms and Complexity x2                        |
 |                                                    |                                                                 |                                                           |
 | _Electives:_                                       | _Electives:_                                                    | _Electives:_                                              |
 | 311 - Artificial Intelligence (RC)<br>&emsp;_Das_  | 390 - Agent-Based Modelling (RC)<br>&emsp;_Dickerson_           | 312 - Software Development<br>&emsp;_Andrews_             |
 | 312 - Software Development<br>&emsp;_Andrews_      | 1053 - Computer Vision<br>&emsp;_Wehrwein_                      | 321 - Bioinformatics Algorithms (RC)<br>&emsp;_Linderman_ |
 | 333 - Quantum Computing<br>&emsp;_Kimmel_          |                                                                 | 425 - Computational Geometry<br>&emsp;_Dickerson_         |
-| 435 - Embedded Systems<br>&emsp;_Vaccari_          |                                                                 | 451 - Machine Learning (RC)<br>&emsp;_Chodrow_            |
+| 435 - Embedded Systems<br>&emsp;_Vaccari_          |                                                                 | 451 - Machine Learning (RC) x2<br>&emsp;_Chodrow_         |
 | 461 - Computer Graphics<br>&emsp;_Caplan_          |                                                                 | 701 - Senior Seminar (RC)<br>&emsp;_Caplan_               |
 | 465 - Information Visualization<br>&emsp;_Andrews_ |                                                                 |                                                           |
 | 702 - Thesis (Part 1)                              | 702 - Thesis (Part 2)                                           |                                                           |
