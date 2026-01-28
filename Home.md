@@ -6,7 +6,7 @@ Here is a broad description on how to [navigate the Computer Science major at Mi
 
 Below are additional resources that you may find useful:
 
-- [Which introductory course should you take? CS 145? CS 150? CS 190?](WhichIntroCourse)
+- [Which introductory course should you take?](WhichIntroCourse)
 - [Advice on picking an advisor and duties relative to advising](MajorAdvising)
 - [Yearly course offerings](YearlyCourseOfferings) ([registration logistics](RegistrationLogistics))
 - [Theses](Theses-in-computer-science) ([past computer science theses](https://repository.middlebury.edu/islandora/search/dc.subject%3A%28Computer%5C%20Science%29?cp=islandora%3Ascholarship))
