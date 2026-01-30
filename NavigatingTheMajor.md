@@ -155,7 +155,7 @@ Scheduling constraints like traveling abroad, completing a senior thesis, or get
 
 ### Sample Schedules
 
-Following are some sample schedules to help you get started. In all cases, "elective" should be taken to mean an elective _or_ a Responsible Computing course.
+Following are some sample schedules to help you get started. In all cases, the major requires 4 electives and an __additional__ responsible computing (RC) course. The latter can be taken in the form of an additional elective or a course that is not a CS major course but counts as RC. [Here is a list](https://www.middlebury.edu/college/academics/computer-science/resources) of courses which will satisfy the RC requirement.
 
 #### Basic, early start
 
