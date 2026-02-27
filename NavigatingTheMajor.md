@@ -102,7 +102,7 @@ Both of CSCI 200 "Math Foundations of Computing" and CSCI 201 "Data Structures" 
 
 Students who have taken or are currently taking MATH 247: Graph Theory or MATH 345: Combinatorics *may* be eligible to waive CS 200 from their major requirements. Such students are encouraged to consult with the department chair about such waivers.
 
-Students who have taken MATH/STAT 310: Probability may be able to enter certain electives for which CS 200 is a listed prerequisite, such as CS 451: Machine Learning and CS 457: Natural Language Processing. Students seeking waivers for the CS 200 prerequisite in these courses may consult the instructors directly. Placement into these courses does not waive CS 200 as a prerequisite for any other courses or as a requirement for the major. 
+Students who have taken MATH/STAT 310: Probability may be able to obtain a waiver of the CS 200 prerequisite for certain electives, such as CS 451: Machine Learning and CS 457: Natural Language Processing. Students seeking waivers for the CS 200 prerequisite in these courses may consult the instructors directly. Receiving a waiver in one of these courses does not waive CS 200 as a prerequisite for any other courses or as a requirement for the major. 
 
 
 
