@@ -1,6 +1,6 @@
 * How many course assistants (CAs) and graders get hired each semester?
 
-  Each semester, the Middlebury Computer Science Department hires approximately 40-50 student CAs and graders.
+  Each semester, the Middlebury Computer Science Department hires approximately 15-25 student CAs and graders.
 
 * Who chooses the CAs and graders?
 
@@ -12,7 +12,7 @@
 
 * What do CAs do?
 
-  CAs host 1-2 hour tutoring sessions, typically in the evenings. CAs are assigned to a particular course and need to stay up to date on the assignments for that course. Students from the course may come to drop-in help sessions at any point during the semester to ask for help on their assignment or on the course material in general. CAs aren’t expected to have all of the answers, we only ask that you do your best to guide students in the right direction.
+  CAs host 2 hour help sessions, typically in the evenings. CAs are assigned to a particular course and need to stay up to date on the assignments for that course. Students from the course may come to drop-in help sessions at any point during the semester to ask for help on their assignment or on the course material in general. CAs aren’t expected to have all of the answers, we only ask that you do your best to guide students in the right direction.
 
 * What do graders do?
 
@@ -24,4 +24,4 @@
 
 * How do I apply?
 
-  Well before the semester begins, all students who are enrolled in a CS course or who have declared a CS major or minor will receive an email from the department containing instructions to apply. You’ll need to fill out the Google Form as well as the Workable application.
+  Well before the semester begins, all students who are enrolled in a CS course or who have declared a CS major or minor will receive an email from the department containing instructions to apply. You’ll need to fill out the Google Form attached in the email to apply.
