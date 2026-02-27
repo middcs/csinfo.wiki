@@ -98,6 +98,15 @@ Both of CSCI 200 "Math Foundations of Computing" and CSCI 201 "Data Structures" 
 
 **If you are planning on only taking one CS courses**, we suggest you **take CSCI 201 "Data Structures"**. CSCI 201 is a **strict prerequisite** for CSCI 202 "Computer Architecture" so, if you take CSCI 201 and then decide you want to continue with CS, you can take CSCI 200 and CSCI 202 the following semester. Further, CSCI201 will "unlock" more electives (check the "Navigating the CS major" handout [here](https://www.middlebury.edu/college/academics/computer-science/resources)).
 
+#### Placement and Waivers for CS 200
+
+Students who have taken or are currently taking MATH 247: Graph Theory or MATH 345: Combinatorics *may* be eligible to waive CS 200 from their major requirements. Such students are encouraged to consult with the department chair about such waivers.
+
+Students who have taken MATH/STAT 310: Probability may be able to enter certain electives for which CS 200 is a listed prerequisite, such as CS 451: Machine Learning and CS 457: Natural Language Processing. Students seeking waivers for the CS 200 prerequisite in these courses may consult the instructors directly. Placement into these courses does not waive CS 200 as a prerequisite for any other courses or as a requirement for the major. 
+
+
+
+
 ### Constructing your CS Path
 
 Beyond the seven specific courses required for the major, the department offers many electives by which students can tailor their computer science education. Broadly speaking, computer science is often broken up into three major categories: theory, applications, and systems. Descriptions of each follow, including lists of classes that usually fall under each, as well as some commentary that might help you decide where to focus. As always, please refer to your advisor for more detailed, personal recommendations and advice (that's why they're called "advisors").
