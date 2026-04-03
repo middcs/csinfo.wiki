@@ -11,23 +11,23 @@ In the tables below:
 
 ## Academic Year 2025-2026
 
+[2026-04-23 - Middlebury College Computer Science Course Preview 2026-2027 (PDF)](./Fa25-2026-CS-Preview.pdf)  
 [2025-10-24 - Middlebury College Computer Science Course Preview Winter-Spring 2026 (PDF)](./Fa25-2026-CS-Preview.pdf)  
 [2025-03-28 - Middlebury College Computer Science Course Preview 2025-2026 (PDF)](./Sp25-2025-2026-CS-Preview.pdf)
 
-| Fall 2025                                          | Winter 2026                                                     | Spring 2026                                               |
-| -------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------- |
-| _Core courses:_                                    | _Don't count towards Major/Minor:_                              | _Core courses:_                                           |
-| 200 - Math Foundations x2                          | 1010 - Applied Data Science (RC)<br>&emsp;_Chodrow & Linderman_ | 200 - Math Foundations                                    |
-| 201 - Data Structures x2                           |                                                                 | 201 - Data Structures x2                                  |
-| 202 - Computer Architecture                        |                                                                 | 202 - Computer Architecture                               |
-| 301 - Theory of Computation                        |                                                                 | 301 - Theory of Computation                               |
-| 302 - Algorithms and Complexity                    |                                                                 | 302 - Algorithms and Complexity x2                        |
-|                                                    |                                                                 |                                                           |
-| _Electives:_                                       | _Electives:_                                                    | _Electives:_                                              |
-| 311 - Artificial Intelligence (RC)<br>&emsp;_Das_  | 390 - Agent-Based Modelling (RC)<br>&emsp;_Dickerson_           | 312 - Software Development<br>&emsp;_Andrews_             |
-| 312 - Software Development<br>&emsp;_Andrews_      | 1053 - Computer Vision<br>&emsp;_Wehrwein_                      | 321 - Bioinformatics Algorithms (RC)<br>&emsp;_Linderman_ |
-| 333 - Quantum Computing<br>&emsp;_Kimmel_          |                                                                 | 425 - Computational Geometry<br>&emsp;_Dickerson_         |
-| 435 - Embedded Systems<br>&emsp;_Vaccari_          |                                                                 | 451 - Machine Learning (RC) x2<br>&emsp;_Chodrow_         |
-| 461 - Computer Graphics<br>&emsp;_Caplan_          |                                                                 | 701 - Senior Seminar (RC)<br>&emsp;_Caplan_               |
-| 465 - Information Visualization<br>&emsp;_Andrews_ |                                                                 |                                                           |
-| 702 - Thesis (Part 1)                              | 702 - Thesis (Part 2)                                           |                                                           |
+| Fall 2026                                          | Winter 2027                                                     | Spring 2027                                                          |
+| -------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------|
+| _Core courses:_                                    | _Don't count towards Major/Minor:_                              | _Core courses:_                                                      |
+| 200 - Math Foundations                             |                                                                 | 200 - Math Foundations                                               |
+| 201 - Data Structures x2                           |                                                                 | 201 - Data Structures x2                                             |
+| 202 - Computer Architecture                        |                                                                 | 202 - Computer Architecture                                          |
+| 301 - Theory of Computation                        |                                                                 | 301 - Theory of Computation                                          |
+| 302 - Algorithms and Complexity                    |                                                                 | 302 - Algorithms and Complexity x2                                   |
+|                                                    |                                                                 |                                                                      |
+| _Electives:_                                       | _Electives:_                                                    | _Electives:_                                                         |
+| 315 - System Programming<br>&emsp;_Johnson_        |  390 - Agent-Based Modelling (RC)<br>&emsp;_Dickerson_          | 311 - Artificial Intelligence (RC)<br>&emsp;_Linderman_              |
+| 333 - Quantum Computing<br>&emsp;_Kimmel_          | 1050 - Crash Course in System Security<br>&emsp;_Johnson_       | 312 - Software Development<br>&emsp;_Biester_                        |
+| 452 - Image Processing<br>&emsp;_Vaccari_          |                                                                 | 414 - Advanced Operating Systems<br>&emsp;_Johnson_                  |
+| 467 - Generative are<br>&emsp;_Andrews_            |                                                                 | 457 - Natural Language Processing (RC)<br>&emsp;_Biester_            |
+| 701 - Senior Seminar (RC)<br>&emsp;_Vaccari_       |                                                                 | 466 - Usable Mobile Interfaces<br>&emsp;_Andrews_                    |
+| 702 - Thesis (Part 1)                              | 702 - Thesis (Part 2)                                           | 701 - Senior Seminar - geospatial computing(RC)<br>&emsp;_Dickerson_ |
