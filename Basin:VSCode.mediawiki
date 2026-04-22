@@ -2,7 +2,7 @@
 
 == Installation ==
 
-Open up the Extensions pane in VSCode. Search for 'Remote - SSH' and click install.
+Open up the Extensions pane in VSCode. Search for 'Remote - SSH' and click install. Note -- the extension may be installed already. If it is, skip to the next step. 
 
 <img width="960" alt="Vscode-extensions" src="https://github.com/user-attachments/assets/037da3a9-c503-4d11-be29-a6f5c2fa3024" />
 
