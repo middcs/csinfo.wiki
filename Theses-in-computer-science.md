@@ -79,11 +79,11 @@ Any professor in the department can advise theses; the formal prerequisite is si
 
 #### Andrea Vaccari
 * For a thesis in image processing:
-  * Required: taken CSCI 452 or has proven prior experience in image analysis projects (biological, biomedical, remote sensing, etc. - specific field is not that relevant).
-  * Required: a project strictly related to image processing, analysis, interpretation
-  * Preferred: completed summer research with me
+  * _Required:_ taken CSCI 452 or has proven prior experience in image analysis projects (biological, biomedical, remote sensing, etc. - specific field is not that relevant).
+  * _Required:_ a project strictly related to image processing, analysis, interpretation
+  * _Preferred:_ completed summer research with me
 * For a non-image processing thesis
   * The project can be theoretical or applied.
-  * Required: The project should be driven by a clear question
-  * Strongly preferred: in conjunction with a draft plan on how you plan to get to an answer.
-  * Preferred: a topic "broadly" related to signal/image/video analysis, modeling of physical phenomena through data analysis. 
+  * _Required:_ The project should be driven by a clear question...
+  * _Strongly preferred:_ ...in conjunction with a draft plan on how you plan to get to an answer (one paragraph - with potential title - describing: (1) the research question and ideally (2) at least 1 paper (conference or journal) about existing work related to this topic).
+  * _Preferred:_ a topic "broadly" related to signal/image/video analysis, modeling of physical phenomena through data analysis. 
