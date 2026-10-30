@@ -19,10 +19,10 @@ In the tables below:
 | -------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------|
 | _Core courses:_                                    | _Don't count towards Major/Minor:_                              | _Core courses:_                                                      |
 | 200 - Math Foundations                             |                                                                 | 200 - Math Foundations                                               |
-| 201 - Data Structures x2                           |                                                                 | 201 - Data Structures x2                                             |
+| 201 - Data Structures                            |                                                                 | 201 - Data Structures                                              |
 | 202 - Computer Architecture                        |                                                                 | 202 - Computer Architecture                                          |
 | 301 - Theory of Computation                        |                                                                 | 301 - Theory of Computation                                          |
-| 302 - Algorithms and Complexity                    |                                                                 | 302 - Algorithms and Complexity x2                                   |
+| 302 - Algorithms and Complexity                    |                                                                 | 302 - Algorithms and Complexity                                    |
 |                                                    |                                                                 |                                                                      |
 | _Electives:_                                       | _Electives:_                                                    | _Electives:_                                                         |
 | 315 - System Programming<br>&emsp;_Johnson_        |  390 - Agent-Based Modelling (RC)<br>&emsp;_Dickerson_          | 311 - Artificial Intelligence (RC)<br>&emsp;_Linderman_              |
@@ -30,4 +30,4 @@ In the tables below:
 | 452 - Image Processing<br>&emsp;_Vaccari_          |                                                                 | 414 - Advanced Operating Systems<br>&emsp;_Johnson_                  |
 | 467 - Generative are<br>&emsp;_Andrews_            |                                                                 | 457 - Natural Language Processing (RC)<br>&emsp;_Biester_            |
 | 701 - Senior Seminar (RC)<br>&emsp;_Vaccari_       |                                                                 | 466 - Usable Mobile Interfaces<br>&emsp;_Andrews_                    |
-| 702 - Thesis (Part 1)                              | 702 - Thesis (Part 2)                                           | 701 - Senior Seminar - geospatial computing(RC)<br>&emsp;_Dickerson_ |
+| 702 - Thesis (Part 1)                              | 702 - Thesis (Part 2)                                           | |
